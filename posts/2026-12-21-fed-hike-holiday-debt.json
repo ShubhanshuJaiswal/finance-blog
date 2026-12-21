@@ -2,5 +2,26 @@
   "title": "The Fed just raised rates again. Here's what it really costs your holiday credit card bill",
   "topic": "Budgeting",
   "date": "2026-12-21",
-  "excerpt": "A quarter-point hike adds about $32 to a $3,000 balance. Your monthly payment can change the bill by more than $1,000."
+  "excerpt": "A quarter-point hike adds about $32 to a $3,000 balance. Your monthly payment can change the bill by more than $1,000.",
+  "cover": {
+    "stat": "$1,000+",
+    "stat_label": "saved on a $3,000 balance by doubling your monthly payment"
+  },
+  "chart": {
+    "title": "Interest paid on a $3,000 card balance at 24% APR",
+    "labels": [
+      "Pay $100/month",
+      "Pay $200/month",
+      "Pay $300/month"
+    ],
+    "values": [
+      1627,
+      602,
+      381
+    ],
+    "prefix": "$",
+    "note": "Illustration: $3,000 balance, no new charges, interest compounded monthly."
+  },
+  "image": "images/2026-12-21-fed-hike-holiday-debt-cover.png",
+  "chart_image": "images/2026-12-21-fed-hike-holiday-debt-chart.png"
 }

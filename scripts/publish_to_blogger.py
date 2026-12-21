@@ -1,4 +1,4 @@
-"""Publish new posts in posts/ to Blogger.
+"""Publish new or changed posts in posts/ to Blogger, with their images.
 
 Each post is two files in posts/:
   <slug>.html  - the article body as an HTML fragment
@@ -8,6 +8,7 @@ Posts already sent are recorded in published.json, so each one goes out once.
 Credentials come from environment variables (GitHub Actions secrets):
   BLOGGER_CLIENT_ID, BLOGGER_CLIENT_SECRET, BLOGGER_REFRESH_TOKEN, BLOGGER_BLOG_ID
 """
+import hashlib
 import json
 import os
 import pathlib
@@ -19,6 +20,7 @@ import urllib.request
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 POSTS = ROOT / "posts"
 STATE = ROOT / "published.json"
+RAW = "https://raw.githubusercontent.com/ShubhanshuJaiswal/finance-blog/main/"
 
 # Blogger themes ignore the blog page's CSS classes, so give each one inline styles.
 STYLES = {
@@ -40,8 +42,8 @@ def env(name):
     return value
 
 
-def request(url, data=None, headers=None):
-    req = urllib.request.Request(url, data=data, headers=headers or {})
+def request(url, data=None, headers=None, method=None):
+    req = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.load(r)
@@ -65,27 +67,52 @@ def styled(html):
     return html
 
 
+def img(path, alt):
+    return (f'<p style="text-align:center"><img src="{RAW}{path}" alt="{alt}" '
+            f'style="max-width:100%;height:auto;border-radius:6px" /></p>')
+
+
+def build(meta, stem):
+    body = styled((POSTS / f"{stem}.html").read_text())
+    alt = meta["title"].replace('"', "&quot;")
+    if meta.get("chart_image"):
+        chart = img(meta["chart_image"], meta.get("chart", {}).get("title", alt).replace('"', "&quot;"))
+        mark = "</table></div>"
+        body = body.replace(mark, mark + "\n" + chart, 1) if mark in body else body + chart
+    if meta.get("image"):
+        body = img(meta["image"], alt) + "\n" + body
+    return body
+
+
 def main():
     done = json.loads(STATE.read_text()) if STATE.exists() else {}
-    pending = sorted(p for p in POSTS.glob("*.json") if p.stem not in done)
-    if not pending:
+    work = []
+    for meta_file in sorted(POSTS.glob("*.json")):
+        meta = json.loads(meta_file.read_text())
+        body = build(meta, meta_file.stem)
+        digest = hashlib.sha256((meta["title"] + body).encode()).hexdigest()
+        if done.get(meta_file.stem, {}).get("hash") != digest:
+            work.append((meta_file.stem, meta, body, digest))
+    if not work:
         print("Nothing new to publish.")
         return
     token = access_token()
     blog = env("BLOGGER_BLOG_ID")
-    for meta_file in pending:
-        meta = json.loads(meta_file.read_text())
-        body = styled((POSTS / f"{meta_file.stem}.html").read_text())
-        post = {"kind": "blogger#post", "title": meta["title"], "content": body,
-                "labels": [meta.get("topic", "Personal finance")]}
-        result = request(
-            f"https://www.googleapis.com/blogger/v3/blogs/{blog}/posts/",
-            json.dumps(post).encode(),
-            {"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
-        )
-        done[meta_file.stem] = {"id": result["id"], "url": result.get("url", "")}
+    headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
+    for stem, meta, body, digest in work:
+        post = {"title": meta["title"], "content": body, "labels": [meta.get("topic", "Personal finance")]}
+        old = done.get(stem)
+        if old:
+            result = request(f"https://www.googleapis.com/blogger/v3/blogs/{blog}/posts/{old['id']}",
+                             json.dumps(post).encode(), headers, "PATCH")
+            verb = "Updated"
+        else:
+            result = request(f"https://www.googleapis.com/blogger/v3/blogs/{blog}/posts/",
+                             json.dumps(dict(post, kind="blogger#post")).encode(), headers)
+            verb = "Published"
+        done[stem] = {"id": result["id"], "url": result.get("url", ""), "hash": digest}
         STATE.write_text(json.dumps(done, indent=2) + "\n")
-        print(f"Published: {meta['title']} -> {result.get('url', result['id'])}")
+        print(f"{verb}: {meta['title']} -> {result.get('url', result['id'])}")
 
 
 if __name__ == "__main__":

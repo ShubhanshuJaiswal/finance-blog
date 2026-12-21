@@ -3,7 +3,7 @@ name: Publish to Blogger
 on:
   push:
     branches: [main]
-    paths: ["posts/**"]
+    paths: ["posts/**", "images/**"]
   workflow_dispatch:
 
 permissions:
