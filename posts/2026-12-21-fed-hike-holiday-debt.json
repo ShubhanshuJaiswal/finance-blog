@@ -1,8 +1,8 @@
 {
-  "title": "The Fed just raised rates again. Here's what it really costs your holiday credit card bill",
+  "title": "How to pay off credit card debt after the Fed's December 2026 rate hike",
   "topic": "Budgeting",
   "date": "2026-12-21",
-  "excerpt": "A quarter-point hike adds about $32 to a $3,000 balance. Your monthly payment can change the bill by more than $1,000.",
+  "excerpt": "The Fed raised rates again, and credit card interest rates will follow. On a $3,000 balance, your monthly payment matters about 30 times more than the hike. Four moves to make before your January statement.",
   "cover": {
     "stat": "$1,000+",
     "stat_label": "saved on a $3,000 balance by doubling your monthly payment"
@@ -23,5 +23,23 @@
     "note": "Illustration: $3,000 balance, no new charges, interest compounded monthly."
   },
   "image": "images/2026-12-21-fed-hike-holiday-debt-cover.png",
-  "chart_image": "images/2026-12-21-fed-hike-holiday-debt-chart.png"
+  "chart_image": "images/2026-12-21-fed-hike-holiday-debt-chart.png",
+  "labels": [
+    "Credit cards",
+    "Debt payoff",
+    "Interest rates",
+    "Federal Reserve",
+    "Saving"
+  ],
+  "seo": {
+    "keyword": "how to pay off credit card debt",
+    "keywords": [
+      "credit card interest rates",
+      "fed raises interest rates",
+      "balance transfer credit card",
+      "high yield savings account"
+    ],
+    "description": "The Fed raised rates in December 2026. See what it adds to your credit card bill and 4 ways to pay off credit card debt faster before January.",
+    "url_slug": "how to pay off credit card debt after fed rate hike"
+  }
 }

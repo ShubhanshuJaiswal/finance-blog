@@ -12,6 +12,7 @@ import hashlib
 import json
 import os
 import pathlib
+import re
 import sys
 import urllib.error
 import urllib.parse
@@ -72,7 +73,51 @@ def img(path, alt):
             f'style="max-width:100%;height:auto;border-radius:6px" /></p>')
 
 
-def build(meta, stem):
+def faq_schema(body):
+    """FAQPage JSON-LD from the post's 'Frequently asked questions' section (h3 question, p answer)."""
+    m = re.search(r"<h2>\s*Frequently asked questions\s*</h2>(.*?)(?=<h2|<div class=|<p class=\"sources|$)", body, re.S | re.I)
+    if not m:
+        return None
+    strip = lambda h: re.sub(r"<[^>]+>", "", h).strip()
+    pairs = re.findall(r"<h3>(.*?)</h3>\s*<p>(.*?)</p>", m.group(1), re.S)
+    if not pairs:
+        return None
+    return {"@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": strip(q), "acceptedAnswer": {"@type": "Answer", "text": strip(a)}}
+        for q, a in pairs]}
+
+
+def schema(meta, body):
+    seo = meta.get("seo", {})
+    article = {"@type": "BlogPosting", "headline": meta["title"][:110], "datePublished": meta.get("date"),
+               "description": seo.get("description", meta.get("excerpt", "")),
+               "keywords": ", ".join([seo.get("keyword", "")] + seo.get("keywords", [])).strip(", "),
+               "articleSection": meta.get("topic"), "inLanguage": "en-US",
+               "author": {"@type": "Organization", "name": "Finance in Everyday Life"}}
+    if meta.get("image"):
+        article["image"] = RAW + meta["image"]
+    graph = [article] + [x for x in [faq_schema(body)] if x]
+    data = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
+    return '<script type="application/ld+json">' + data.replace("</", "<\\/") + "</script>"
+
+
+def related(meta, stem, done):
+    """Up to 3 earlier posts, same topic first: internal links for readers and search engines."""
+    earlier = []
+    for f in POSTS.glob("*.json"):
+        if f.stem == stem or f.stem not in done or not done[f.stem].get("url"):
+            continue
+        m = json.loads(f.read_text())
+        if m.get("date", "") < meta.get("date", "") or (m.get("date") == meta.get("date") and f.stem < stem):
+            earlier.append((m.get("topic") == meta.get("topic"), m.get("date", ""), m["title"], done[f.stem]["url"]))
+    earlier.sort(reverse=True)
+    if not earlier:
+        return ""
+    items = "".join(f'<li><a href="{u}">{t}</a></li>' for _, _, t, u in earlier[:3])
+    return f"<h2>Keep reading</h2><ul>{items}</ul>"
+
+
+def build(meta, stem, done=None):
     body = styled((POSTS / f"{stem}.html").read_text())
     alt = meta["title"].replace('"', "&quot;")
     if meta.get("chart_image"):
@@ -81,7 +126,16 @@ def build(meta, stem):
         body = body.replace(mark, mark + "\n" + chart, 1) if mark in body else body + chart
     if meta.get("image"):
         body = img(meta["image"], alt) + "\n" + body
-    return body
+    links = related(meta, stem, done or {})
+    if links:
+        cut = body.find('<p style="font-size:.9em;color:#4d5e66">Sources:')
+        body = body[:cut] + links + body[cut:] if cut > 0 else body + links
+    return body + "\n" + schema(meta, body)
+
+
+def labels(meta):
+    out = [meta.get("topic", "Personal finance")] + meta.get("labels", [])
+    return list(dict.fromkeys(l.strip() for l in out if l.strip()))[:6]
 
 
 def main():
@@ -89,7 +143,7 @@ def main():
     work = []
     for meta_file in sorted(POSTS.glob("*.json")):
         meta = json.loads(meta_file.read_text())
-        body = build(meta, meta_file.stem)
+        body = build(meta, meta_file.stem, done)
         digest = hashlib.sha256((meta["title"] + body).encode()).hexdigest()
         if done.get(meta_file.stem, {}).get("hash") != digest:
             work.append((meta_file.stem, meta, body, digest))
@@ -100,15 +154,21 @@ def main():
     blog = env("BLOGGER_BLOG_ID")
     headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
     for stem, meta, body, digest in work:
-        post = {"title": meta["title"], "content": body, "labels": [meta.get("topic", "Personal finance")]}
+        post = {"title": meta["title"], "content": body, "labels": labels(meta)}
         old = done.get(stem)
         if old:
             result = request(f"https://www.googleapis.com/blogger/v3/blogs/{blog}/posts/{old['id']}",
                              json.dumps(post).encode(), headers, "PATCH")
             verb = "Updated"
         else:
+            # Blogger builds the post's URL from the title it is created with, so create it
+            # with the short keyword phrase (a clean, keyword-rich URL), then set the real title.
+            url_title = meta.get("seo", {}).get("url_slug") or meta.get("seo", {}).get("keyword") or meta["title"]
             result = request(f"https://www.googleapis.com/blogger/v3/blogs/{blog}/posts/",
-                             json.dumps(dict(post, kind="blogger#post")).encode(), headers)
+                             json.dumps(dict(post, kind="blogger#post", title=url_title)).encode(), headers)
+            if url_title != meta["title"]:
+                result = request(f"https://www.googleapis.com/blogger/v3/blogs/{blog}/posts/{result['id']}",
+                                 json.dumps({"title": meta["title"]}).encode(), headers, "PATCH")
             verb = "Published"
         done[stem] = {"id": result["id"], "url": result.get("url", ""), "hash": digest}
         STATE.write_text(json.dumps(done, indent=2) + "\n")

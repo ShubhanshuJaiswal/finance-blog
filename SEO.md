@@ -1,0 +1,39 @@
+# SEO checklist for every post
+
+Audience: US readers searching Google for personal-finance answers.
+
+## 1. Keyword research (free)
+- After picking the day's angle, list 6-10 candidate search phrases and check them in ONE call to
+  Uplika `research_google_keywords` (country "US", max 30). It is free; never call it per keyword.
+- Pick a **primary keyword**: real monthly searches (ideally 1,000+), clearly matching the post.
+  Prefer evergreen "how to / what is / best way" phrases over news phrases nobody searches
+  (example: "fed rate hike credit cards" = 10/month; "how to pay off credit card debt" = 8,100/month).
+- Pick 3-5 **secondary keywords** from the results/ideas.
+
+## 2. On-page rules
+- Title (50-70 characters): starts with or contains the primary keyword, natural sentence case,
+  includes the year when timely. No clickbait, no excess punctuation.
+- Primary keyword in: the first sentence of the lede, at least one h2, the image alt (the title),
+  and naturally 3-5 times in the body. Never stuff keywords.
+- Secondary keywords in h2/h3 headings and body where they fit naturally.
+- End the body with `<h2>Frequently asked questions</h2>` and 3-4 `<h3>question</h3><p>answer</p>`
+  pairs written as people search them ("Is a balance transfer credit card worth it in 2026?").
+  Answers: 1-3 sentences, plain text inside a single <p>. Place it before the takeaway div.
+- 2+ outbound links to authoritative sources (IRS, Fed, CFPB, SSA, FDIC, major outlets).
+
+## 3. Post .json fields
+```
+"labels": ["3-5 specific category labels, e.g. Credit cards", "Debt payoff"],
+"seo": {
+  "keyword": "primary keyword",
+  "keywords": ["secondary 1", "secondary 2", "secondary 3"],
+  "description": "140-160 characters, includes the primary keyword, says what the reader gets",
+  "url_slug": "primary keyword plus 1-3 words, lowercase, no stop-word padding"
+}
+```
+
+## 4. What the publisher does automatically
+- Creates the Blogger post with `url_slug` first, so the URL is short and keyword-rich.
+- Adds topic + labels as Blogger labels, cover and chart images with alt text,
+  a "Keep reading" block linking up to 3 earlier posts (same topic first),
+  and BlogPosting + FAQPage structured data (JSON-LD).
