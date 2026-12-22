@@ -87,17 +87,12 @@ def faq_schema(body):
         for q, a in pairs]}
 
 
-def schema(meta, body):
-    seo = meta.get("seo", {})
-    article = {"@type": "BlogPosting", "headline": meta["title"][:110], "datePublished": meta.get("date"),
-               "description": seo.get("description", meta.get("excerpt", "")),
-               "keywords": ", ".join([seo.get("keyword", "")] + seo.get("keywords", [])).strip(", "),
-               "articleSection": meta.get("topic"), "inLanguage": "en-US",
-               "author": {"@type": "Organization", "name": "Finance in Everyday Life"}}
-    if meta.get("image"):
-        article["image"] = RAW + meta["image"]
-    graph = [article] + [x for x in [faq_schema(body)] if x]
-    data = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False)
+def schema(body):
+    """FAQPage data only: Blogger adds its own BlogPosting block (headline, dates, author) to every post."""
+    faq = faq_schema(body)
+    if not faq:
+        return ""
+    data = json.dumps({"@context": "https://schema.org", **faq}, ensure_ascii=False)
     return '<script type="application/ld+json">' + data.replace("</", "<\\/") + "</script>"
 
 
@@ -130,7 +125,7 @@ def build(meta, stem, done=None):
     if links:
         cut = body.find('<p style="font-size:.9em;color:#4d5e66">Sources:')
         body = body[:cut] + links + body[cut:] if cut > 0 else body + links
-    return body + "\n" + schema(meta, body)
+    return body + "\n" + schema(body)
 
 
 def labels(meta):

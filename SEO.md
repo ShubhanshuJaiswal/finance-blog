@@ -36,4 +36,4 @@ Audience: US readers searching Google for personal-finance answers.
 - Creates the Blogger post with `url_slug` first, so the URL is short and keyword-rich.
 - Adds topic + labels as Blogger labels, cover and chart images with alt text,
   a "Keep reading" block linking up to 3 earlier posts (same topic first),
-  and BlogPosting + FAQPage structured data (JSON-LD).
+  and FAQPage structured data (JSON-LD). Blogger itself adds the BlogPosting data.
