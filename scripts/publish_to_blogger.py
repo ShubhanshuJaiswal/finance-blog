@@ -14,12 +14,14 @@ import os
 import pathlib
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 POSTS = ROOT / "posts"
+ARCHIVE = ROOT / "archive"  # posts written before this repo; originals/ holds untouched backups
 STATE = ROOT / "published.json"
 RAW = "https://raw.githubusercontent.com/ShubhanshuJaiswal/finance-blog/main/"
 
@@ -133,6 +135,22 @@ def labels(meta):
     return list(dict.fromkeys(l.strip() for l in out if l.strip()))[:6]
 
 
+def archive_work(done):
+    """Edited copies of posts that already exist on Blogger: always updated in place by id, never created."""
+    work = []
+    for f in sorted(ARCHIVE.glob("*.json")):
+        meta = json.loads(f.read_text())
+        body = (ARCHIVE / f"{f.stem}.html").read_text()
+        faq = schema(body)
+        body = body + faq if faq else body
+        key = f"archive/{f.stem}"
+        digest = hashlib.sha256((meta["title"] + body + ",".join(meta["labels"])).encode()).hexdigest()
+        if done.get(key, {}).get("hash") != digest:
+            done.setdefault(key, {"id": meta["id"], "url": meta["url"], "hash": ""})
+            work.append((key, meta, body, digest))
+    return work
+
+
 def main():
     done = json.loads(STATE.read_text()) if STATE.exists() else {}
     work = []
@@ -142,6 +160,7 @@ def main():
         digest = hashlib.sha256((meta["title"] + body).encode()).hexdigest()
         if done.get(meta_file.stem, {}).get("hash") != digest:
             work.append((meta_file.stem, meta, body, digest))
+    work += archive_work(done)
     if not work:
         print("Nothing new to publish.")
         return
@@ -149,7 +168,8 @@ def main():
     blog = env("BLOGGER_BLOG_ID")
     headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
     for stem, meta, body, digest in work:
-        post = {"title": meta["title"], "content": body, "labels": labels(meta)}
+        time.sleep(1)  # stay well under Blogger's rate limit
+        post = {"title": meta["title"], "content": body, "labels": meta["labels"] if stem.startswith("archive/") else labels(meta)}
         old = done.get(stem)
         if old:
             result = request(f"https://www.googleapis.com/blogger/v3/blogs/{blog}/posts/{old['id']}",
