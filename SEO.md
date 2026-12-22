@@ -37,3 +37,10 @@ Audience: US readers searching Google for personal-finance answers.
 - Adds topic + labels as Blogger labels, cover and chart images with alt text,
   a "Keep reading" block linking up to 3 earlier posts (same topic first),
   and FAQPage structured data (JSON-LD). Blogger itself adds the BlogPosting data.
+
+## 5. Search description (the owner pastes it by hand)
+The publisher cannot set Blogger's Search Description field. So the final summary to the owner of
+every run must end with this block, ready to copy:
+- the post's Blogspot link
+- the exact `seo.description` text on its own line (140-155 characters)
+- "Paste into Blogger > Posts > this post > Post settings > Search Description > Update"
