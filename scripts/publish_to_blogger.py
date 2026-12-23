@@ -140,7 +140,11 @@ def labels(meta):
 def archive_work(done):
     """Edited copies of posts that already exist on Blogger: always updated in place by id, never created."""
     work = []
+    plan = ROOT / "archive_actions.json"
+    drafts = json.loads(plan.read_text()).get("to_draft", {}) if plan.exists() else {}
     for f in sorted(ARCHIVE.glob("*.json")):
+        if f.stem in drafts:
+            continue
         meta = json.loads(f.read_text())
         body = (ARCHIVE / f"{f.stem}.html").read_text()
         faq = schema(body)
@@ -151,6 +155,31 @@ def archive_work(done):
             done.setdefault(key, {"id": meta["id"], "url": meta["url"], "hash": ""})
             work.append((key, meta, body, digest))
     return work
+
+
+def actions(blog):
+    """One-time changes listed in archive_actions.json: move posts to drafts (nothing is deleted) or change their date."""
+    plan_file, state = ROOT / "archive_actions.json", ROOT / "archive_actions_done.json"
+    if not plan_file.exists():
+        return
+    plan = json.loads(plan_file.read_text())
+    done = json.loads(state.read_text()) if state.exists() else {}
+    jobs = [(f"draft/{k}", i, None) for k, i in plan.get("to_draft", {}).items()]
+    jobs += [(f"date/{k}/{v['published']}", v["id"], v["published"]) for k, v in plan.get("redate", {}).items()]
+    jobs = [j for j in jobs if j[0] not in done]
+    if not jobs:
+        return
+    headers = {"Authorization": f"Bearer {access_token()}", "Content-Type": "application/json"}
+    base = f"https://www.googleapis.com/blogger/v3/blogs/{blog}/posts"
+    for key, pid, date in jobs:
+        time.sleep(1)
+        if date:
+            r = request(f"{base}/{pid}", json.dumps({"published": date}).encode(), headers, "PATCH")
+        else:
+            r = request(f"{base}/{pid}/revert", b"", headers, "POST")
+        done[key] = {"status": r.get("status"), "published": r.get("published"), "url": r.get("url")}
+        state.write_text(json.dumps(done, indent=2) + "\n")
+        print(f"Action: {key} -> {r.get('status')} {r.get('published')} {r.get('url')}")
 
 
 def pages(blog):
@@ -222,3 +251,4 @@ def main():
 if __name__ == "__main__":
     main()
     pages(env("BLOGGER_BLOG_ID"))
+    actions(env("BLOGGER_BLOG_ID"))
