@@ -1,11 +1,16 @@
 {
   "id": "5578724786273599833",
   "url": "https://raodtofinance.blogspot.com/2021/10/what-is-difference-between-interest.html",
-  "title": "Interest Paid vs Interest Accrued on a Fixed Deposit in India",
+  "title": "Interest accrued vs. interest paid on a CD, explained",
+  "topic": "Frugal living",
   "labels": [
-    "bank",
-    "Fixed deposit",
     "Saving",
-    "India"
-  ]
+    "CDs",
+    "Bank accounts"
+  ],
+  "cover": {
+    "stat": "$406",
+    "stat_label": "earned in a year on a $10,000 CD at 4%"
+  },
+  "image": "images/what-is-difference-between-interest-cover.png"
 }

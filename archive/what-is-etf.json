@@ -1,12 +1,17 @@
 {
   "id": "9023250175679267245",
   "url": "https://raodtofinance.blogspot.com/2021/11/what-is-etf.html",
-  "title": "What Is an ETF? How to Invest in ETFs in India",
+  "title": "What is an ETF? A plain-English guide for US investors",
+  "topic": "Investing",
   "labels": [
-    "ETF",
     "Investing",
-    "Investment",
-    "Stock",
-    "India"
-  ]
+    "ETF",
+    "Index funds",
+    "Stock"
+  ],
+  "cover": {
+    "stat": "0.14%",
+    "stat_label": "average yearly fee on index stock ETFs in 2025"
+  },
+  "image": "images/what-is-etf-cover.png"
 }

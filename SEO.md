@@ -49,3 +49,7 @@ every run must end with this block, ready to copy:
 Drawn by scripts/make_images.py in the blog theme's green (#729c0b). Covers carry no title: the theme prints it below and
 crops the picture. `cover.stat` (the post's best number) and a short `stat_label` appear beside a topic icon.
 To redraw a picture that is already published, add `"image_version": "-v2"` (then -v3...) to the post's .json.
+
+## 7. US only (owner, 2026-12-23)
+Every post, title, example, figure, source and keyword is for US readers: dollars, US law, IRS/Fed/SEC/FDIC sources, US products,
+American spelling. No India-specific topics. Link only to US-focused posts.

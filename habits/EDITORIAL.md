@@ -36,3 +36,7 @@ Read the Search Console figures the owner shares. Improve posts ranking 5-20 bef
 - Give each post its own "scene" in the .json so covers don't repeat: {"wall": "window|night|clock|calendar|shelf", "table": [2-4 of
   seedling, sprout, plant, mug, glass, bookstack, books, alarm, lamp, phone, openbook, apple, notebook, shoes]}. Keep tall items (bookstack, lamp) at the sides.
 - Font for charts and printables: Open Sans. If a published picture is redrawn, give the file a new name (Blogger caches by address).
+
+## US only (owner, 2026-12-23)
+Write for US readers: American spelling, US keywords (country "US"), US examples (Fahrenheit, miles, ET times, US holidays and school
+year) and US sources first (CDC, NIH, NSF, US universities). Foreign studies are fine when they are the best evidence: say where they're from.

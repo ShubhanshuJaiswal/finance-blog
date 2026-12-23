@@ -1,10 +1,16 @@
 {
   "id": "2808430836092665535",
   "url": "https://raodtofinance.blogspot.com/2021/11/positive-pay-system-for-cheques.html",
-  "title": "Positive Pay System for Cheques: How It Works",
+  "title": "What is positive pay? How it stops check fraud",
+  "topic": "Personal finance",
   "labels": [
-    "bank",
-    "SBI",
-    "India"
-  ]
+    "Check fraud",
+    "Bank accounts",
+    "Small business"
+  ],
+  "cover": {
+    "stat": "$688M",
+    "stat_label": "in mail-theft check fraud reports in just six months"
+  },
+  "image": "images/positive-pay-system-for-cheques-cover.png"
 }

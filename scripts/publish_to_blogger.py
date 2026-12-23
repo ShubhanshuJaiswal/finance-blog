@@ -153,6 +153,33 @@ def archive_work(done):
     return work
 
 
+def pages(blog):
+    """Update existing Blogger pages from pages/<name>.html + .json {"title", "url_path"}. Never creates or deletes one."""
+    folder, state = ROOT / "pages", ROOT / "published_pages.json"
+    done = json.loads(state.read_text()) if state.exists() else {}
+    todo = []
+    for f in sorted(folder.glob("*.json")):
+        meta, body = json.loads(f.read_text()), f.with_suffix(".html").read_text()
+        body += schema(body)
+        digest = hashlib.sha256((meta["title"] + body).encode()).hexdigest()
+        if done.get(f.stem) != digest:
+            todo.append((f.stem, meta, body, digest))
+    if not todo:
+        return
+    headers = {"Authorization": f"Bearer {access_token()}", "Content-Type": "application/json"}
+    base = f"https://www.googleapis.com/blogger/v3/blogs/{blog}/pages"
+    live = request(base, headers=headers).get("items", [])
+    for stem, meta, body, digest in todo:
+        match = [x for x in live if x.get("url", "").endswith(meta["url_path"])]
+        if not match:
+            print(f"No page at {meta['url_path']}: skipped.")
+            continue
+        r = request(f"{base}/{match[0]['id']}", json.dumps({"title": meta["title"], "content": body}).encode(), headers, "PATCH")
+        done[stem] = digest
+        state.write_text(json.dumps(done, indent=2) + "\n")
+        print(f"Page updated: {meta['title']} -> {r.get('url', '')}")
+
+
 def main():
     done = json.loads(STATE.read_text()) if STATE.exists() else {}
     work = []
@@ -194,3 +221,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    pages(env("BLOGGER_BLOG_ID"))
