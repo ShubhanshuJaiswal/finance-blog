@@ -1,0 +1,42 @@
+{
+  "title": "How to build good habits that last longer than January",
+  "cover_title": "How to build good habits that outlast January",
+  "topic": "Habit building",
+  "date": "2026-12-23",
+  "excerpt": "Forget 21 days. Here's how long habits really take, and five steps that make the wait easier.",
+  "labels": [
+    "Good habits",
+    "New Year",
+    "Habit science"
+  ],
+  "seo": {
+    "keyword": "how to build good habits",
+    "keywords": [
+      "how to build a habit",
+      "good habits",
+      "how long does it take to build a habit"
+    ],
+    "description": "Learn how to build good habits that last: how long it really takes (not 21 days) and five simple steps to keep going after you miss a day.",
+    "url_slug": "how to build good habits"
+  },
+  "chart": {
+    "title": "How long does a new habit take?",
+    "labels": [
+      "Popular claim",
+      "Fastest person",
+      "Average",
+      "Slowest person"
+    ],
+    "values": [
+      21,
+      18,
+      66,
+      254
+    ],
+    "prefix": "",
+    "suffix": " days",
+    "note": "UCL study of 96 people. The slowest time is an estimate beyond the 84-day study."
+  },
+  "image": "images/2026-12-23-how-to-build-good-habits-cover.png",
+  "chart_image": "images/2026-12-23-how-to-build-good-habits-chart.png"
+}

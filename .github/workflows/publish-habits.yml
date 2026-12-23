@@ -1,0 +1,39 @@
+name: Publish habits blog
+
+on:
+  push:
+    branches: [main]
+    paths: ["habits/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-habits
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publish new posts
+        env:
+          BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
+          BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
+          BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
+        run: python habits/scripts/publish.py
+      - name: Record published posts
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git add habits/published*.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Record published habits posts [skip ci]"
+          git pull --rebase origin main
+          git push
