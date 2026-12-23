@@ -183,7 +183,7 @@ def actions(blog):
 
 
 def pages(blog):
-    """Update existing Blogger pages from pages/<name>.html + .json {"title", "url_path"}. Never creates or deletes one."""
+    """Update existing Blogger pages from pages/<name>.html + .json {"title", "url_path"}. Creates one only if its json has "create": true. Never deletes."""
     folder, state = ROOT / "pages", ROOT / "published_pages.json"
     done = json.loads(state.read_text()) if state.exists() else {}
     todo = []
@@ -200,6 +200,12 @@ def pages(blog):
     live = request(base, headers=headers).get("items", [])
     for stem, meta, body, digest in todo:
         match = [x for x in live if x.get("url", "").endswith(meta["url_path"])]
+        if not match and meta.get("create"):
+            r = request(base, json.dumps({"title": meta["title"], "content": body}).encode(), headers, "POST")
+            done[stem] = digest
+            state.write_text(json.dumps(done, indent=2) + "\n")
+            print(f"Page created: {meta['title']} -> {r.get('url', '')}")
+            continue
         if not match:
             print(f"No page at {meta['url_path']}: skipped.")
             continue
