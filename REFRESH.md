@@ -1,6 +1,6 @@
 # Refresh queue: older posts to rewrite for US readers
 
-Two per run, top to bottom. Tick a post ([x] + date) once it is live. Web addresses never change.
+One per run (two runs a week), top to bottom. Tick a post ([x] + date) once it is live. Web addresses never change.
 
 - [ ] how-to-choose-credit-card-for-your-needs
 - [ ] choose-best-checking-account
