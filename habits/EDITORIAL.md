@@ -29,3 +29,10 @@ Pace: 3 posts a week (Mon, Wed, Fri). Quality before volume: mass-produced pages
 
 ## Monthly review
 Read the Search Console figures the owner shares. Improve posts ranking 5-20 before writing new ones on the same subject.
+
+## Pictures (match the blog theme)
+- Theme colors only: teal #25a186, pale mint #e5f0ee, white, near-black #292929, plus the shades #14584a and #9fd3c6. No other colors, including in printables.
+- Covers are text-free 1200x800 illustrations; the theme shows them at 3:2 and prints the title below.
+- Give each post its own "scene" in the .json so covers don't repeat: {"wall": "window|night|clock|calendar|shelf", "table": [2-4 of
+  seedling, sprout, plant, mug, glass, bookstack, books, alarm, lamp, phone, openbook, apple, notebook, shoes]}. Keep tall items (bookstack, lamp) at the sides.
+- Font for charts and printables: Open Sans. If a published picture is redrawn, give the file a new name (Blogger caches by address).
