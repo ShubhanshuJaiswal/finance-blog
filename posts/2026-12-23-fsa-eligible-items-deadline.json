@@ -1,0 +1,45 @@
+{
+  "title": "FSA eligible items: what to buy before the December 31, 2026 deadline",
+  "topic": "Personal finance",
+  "date": "2026-12-23",
+  "excerpt": "About 4 in 10 FSA holders lose money at the deadline, $404 on average. Here's what you can buy without a prescription, what gets rejected, and what a leftover balance really costs you.",
+  "labels": [
+    "FSA",
+    "Health care costs",
+    "Year-end checklist",
+    "Tax savings"
+  ],
+  "seo": {
+    "keyword": "FSA eligible items",
+    "keywords": [
+      "FSA deadline 2026",
+      "FSA rollover",
+      "what is FSA eligible",
+      "how to use FSA money before it expires"
+    ],
+    "description": "FSA eligible items to buy before the December 31, 2026 deadline, what gets rejected, and the math on what a leftover balance really costs you.",
+    "url_slug": "fsa eligible items 2026 deadline"
+  },
+  "cover": {
+    "stat": "$404",
+    "stat_label": "average FSA money lost by those who forfeited"
+  },
+  "chart": {
+    "title": "How far ahead you finish with $404 left in your FSA",
+    "labels": [
+      "Let it expire",
+      "Spend $200",
+      "Spend all $404"
+    ],
+    "values": [
+      40.75,
+      240.75,
+      444.75
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "note": "Illustration: $1,500 contributed, 22% bracket plus 7.65% payroll tax, no state tax or carryover."
+  },
+  "image": "images/2026-12-23-fsa-eligible-items-deadline-cover.png",
+  "chart_image": "images/2026-12-23-fsa-eligible-items-deadline-chart.png"
+}
