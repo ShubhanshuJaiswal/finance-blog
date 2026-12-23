@@ -9,18 +9,38 @@
   },
   "chart": {
     "title": "Max 2027 401(k) contribution by age",
-    "labels": ["Under 50", "Age 50+", "Ages 60-63"],
-    "values": [25500, 34000, 37250],
+    "labels": [
+      "Under 50",
+      "Age 50+",
+      "Ages 60-63"
+    ],
+    "values": [
+      25500,
+      34000,
+      37250
+    ],
     "prefix": "$",
     "note": "Illustration: employee contributions only, employer match not included; 60-63 catch-up requires plan support."
   },
-  "image": "images/2026-12-22-max-401k-contribution-2027-cover.png",
-  "chart_image": "images/2026-12-22-max-401k-contribution-2027-chart.png",
-  "labels": ["401k", "Retirement planning", "Contribution limits", "IRA", "Catch-up contributions"],
+  "image": "images/2026-12-22-max-401k-contribution-2027-cover-v2.png",
+  "chart_image": "images/2026-12-22-max-401k-contribution-2027-chart-v2.png",
+  "labels": [
+    "401k",
+    "Retirement planning",
+    "Contribution limits",
+    "IRA",
+    "Catch-up contributions"
+  ],
   "seo": {
     "keyword": "max 401k contribution",
-    "keywords": ["401k limit 2027", "401k catch-up contribution", "IRA contribution limit 2027", "how much should I contribute to my 401k"],
+    "keywords": [
+      "401k limit 2027",
+      "401k catch-up contribution",
+      "IRA contribution limit 2027",
+      "how much should I contribute to my 401k"
+    ],
     "description": "The max 401k contribution rises to $25,500 in 2027. See the new catch-up limits by age and exactly how much to change on each paycheck before January.",
     "url_slug": "max 401k contribution 2027 limits"
-  }
+  },
+  "image_version": "-v2"
 }

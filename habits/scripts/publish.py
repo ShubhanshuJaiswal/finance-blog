@@ -11,7 +11,7 @@ import publish_to_blogger as pb
 FINANCE_ID = "1606679267071833560"
 pb.POSTS, pb.ARCHIVE, pb.STATE = HERE / "posts", HERE / "archive", HERE / "published.json"
 pb.RAW = "https://raw.githubusercontent.com/ShubhanshuJaiswal/finance-blog/main/habits/"
-pb.STYLES = {k: v.replace("#d6127e", "#25a186").replace("#bfe3ee", "#e5f0ee").replace("#13242e", "#25a186").replace("#d9dccd", "#e5f0ee")
+pb.STYLES = {k: v.replace("#729c0b", "#25a186").replace("#eef4dc", "#e5f0ee").replace("#212121", "#25a186").replace("#d9dccd", "#e5f0ee")
              for k, v in pb.STYLES.items()}  # the Blogger theme's colors
 
 

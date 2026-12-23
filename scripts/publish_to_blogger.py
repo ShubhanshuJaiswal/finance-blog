@@ -27,13 +27,13 @@ RAW = "https://raw.githubusercontent.com/ShubhanshuJaiswal/finance-blog/main/"
 
 # Blogger themes ignore the blog page's CSS classes, so give each one inline styles.
 STYLES = {
-    'class="lede"': 'style="font-size:1.15em;border-left:5px solid #d6127e;padding-left:14px"',
-    'class="takeaway"': 'style="background:#bfe3ee;padding:6px 20px 12px;border-radius:6px;margin:28px 0"',
+    'class="lede"': 'style="font-size:1.15em;border-left:5px solid #729c0b;padding-left:14px"',
+    'class="takeaway"': 'style="background:#eef4dc;padding:6px 20px 12px;border-radius:6px;margin:28px 0"',
     'class="note"': 'style="font-size:.9em;color:#4d5e66"',
     'class="sources"': 'style="font-size:.9em;color:#4d5e66"',
     'class="table"': 'style="overflow-x:auto"',
     'class="stack"': 'style="border-collapse:collapse;width:100%"',
-    "<th>": '<th style="text-align:left;padding:6px 8px;border-bottom:2px solid #13242e">',
+    "<th>": '<th style="text-align:left;padding:6px 8px;border-bottom:2px solid #212121">',
     "<td>": '<td style="padding:6px 8px;border-bottom:1px solid #d9dccd">',
 }
 
@@ -132,6 +132,8 @@ def build(meta, stem, done=None):
 
 def labels(meta):
     out = [meta.get("topic", "Personal finance")] + meta.get("labels", [])
+    # Labels are case-sensitive: older posts and the blog's menu use this spelling.
+    out = ["Financial Independence" if l.lower() == "financial independence" else l for l in out]
     return list(dict.fromkeys(l.strip() for l in out if l.strip()))[:6]
 
 

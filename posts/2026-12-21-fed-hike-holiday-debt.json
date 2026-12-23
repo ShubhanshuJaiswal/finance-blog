@@ -22,8 +22,8 @@
     "prefix": "$",
     "note": "Illustration: $3,000 balance, no new charges, interest compounded monthly."
   },
-  "image": "images/2026-12-21-fed-hike-holiday-debt-cover.png",
-  "chart_image": "images/2026-12-21-fed-hike-holiday-debt-chart.png",
+  "image": "images/2026-12-21-fed-hike-holiday-debt-cover-v2.png",
+  "chart_image": "images/2026-12-21-fed-hike-holiday-debt-chart-v2.png",
   "labels": [
     "Credit cards",
     "Debt payoff",
@@ -41,5 +41,6 @@
     ],
     "description": "The Fed raised rates in December 2026. See what it adds to your credit card bill and 4 ways to pay off credit card debt faster before January.",
     "url_slug": "how to pay off credit card debt after fed rate hike"
-  }
+  },
+  "image_version": "-v2"
 }

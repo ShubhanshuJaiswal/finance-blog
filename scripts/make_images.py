@@ -18,13 +18,10 @@ import sys
 
 import cairocffi as cairo
 
-SEA, LAND, INK, BROWN, MAG = "#bfe3ee", "#fbfbf2", "#13242e", "#a8551b", "#d6127e"
+# Colors of the Blogger theme (green #729c0b); gold only for coins.
+SEA, LAND, INK, BROWN, MAG = "#cfe08f", "#ffffff", "#212121", "#4f6e06", "#729c0b"
 HEAD, BODY = "Inter Display ExtraBold", "Inter SemiBold"
-TOPIC_TINT = {
-    "Budgeting": "#bfe3ee", "Frugal living": "#d8ecc9", "Saving for retirement": "#f3dfc4",
-    "Investing": "#cfe0f7", "Cryptocurrency": "#e5d9f2", "Financial independence": "#f6d6e6",
-    "Side hustles": "#fbe7b5", "Personal finance": "#d9ece6",
-}
+TINT = "#eef4dc"
 
 
 def rgb(h, a=1):
@@ -96,13 +93,13 @@ def m_card(c, x, y):
 
 
 def m_piggy(c, x, y):
-    c.save(); c.translate(x + 180, y + 200); c.scale(1.25, 1); c.arc(0, 0, 110, 0, 2 * math.pi); c.restore(); fill(c, "#f4a7c4")
-    c.move_to(x + 110, y + 120); c.line_to(x + 120, y + 70); c.line_to(x + 160, y + 105); c.close_path(); fill(c, "#f4a7c4", lw=4)
-    rrect(c, x + 300, y + 170, 46, 56, 16); fill(c, "#f4a7c4", lw=4)
+    c.save(); c.translate(x + 180, y + 200); c.scale(1.25, 1); c.arc(0, 0, 110, 0, 2 * math.pi); c.restore(); fill(c, "#b9d46a")
+    c.move_to(x + 110, y + 120); c.line_to(x + 120, y + 70); c.line_to(x + 160, y + 105); c.close_path(); fill(c, "#b9d46a", lw=4)
+    rrect(c, x + 300, y + 170, 46, 56, 16); fill(c, "#b9d46a", lw=4)
     c.arc(x + 250, y + 170, 9, 0, 2 * math.pi); c.set_source_rgba(*rgb(INK)); c.fill()
     rrect(c, x + 150, y + 92, 70, 12, 6); c.fill()
     for lx in (110, 230):
-        rrect(c, x + lx, y + 285, 34, 50, 8); fill(c, "#f4a7c4", lw=4)
+        rrect(c, x + lx, y + 285, 34, 50, 8); fill(c, "#b9d46a", lw=4)
     c.arc(x + 185, y + 40, 34, 0, 2 * math.pi); fill(c, "#f2c14e", lw=4)
 
 
@@ -138,7 +135,7 @@ def m_coin(c, x, y):
 
 def m_mountain(c, x, y):
     c.move_to(x + 10, y + 330); c.line_to(x + 150, y + 110); c.line_to(x + 210, y + 190)
-    c.line_to(x + 260, y + 140); c.line_to(x + 350, y + 330); c.close_path(); fill(c, "#d8ecc9")
+    c.line_to(x + 260, y + 140); c.line_to(x + 350, y + 330); c.close_path(); fill(c, "#cfe08f")
     c.set_source_rgba(*rgb(MAG)); c.set_line_width(7); c.set_dash([14, 10])
     c.move_to(x + 40, y + 320); c.curve_to(x + 140, y + 290, x + 90, y + 200, x + 150, y + 112); c.stroke(); c.set_dash([])
     c.set_source_rgba(*rgb(INK)); c.set_line_width(6); c.move_to(x + 150, y + 112); c.line_to(x + 150, y + 30); c.stroke()
@@ -148,16 +145,16 @@ def m_mountain(c, x, y):
 def m_laptop(c, x, y):
     rrect(c, x + 60, y + 60, 240, 170, 14); fill(c, INK)
     c.rectangle(x + 78, y + 78, 204, 134); c.set_source_rgba(*rgb(SEA)); c.fill()
-    c.move_to(x + 20, y + 250); c.line_to(x + 340, y + 250); c.line_to(x + 310, y + 290); c.line_to(x + 50, y + 290); c.close_path(); fill(c, "#d9dccd")
+    c.move_to(x + 20, y + 250); c.line_to(x + 340, y + 250); c.line_to(x + 310, y + 290); c.line_to(x + 50, y + 290); c.close_path(); fill(c, "#efefef")
     font(c, HEAD, 64); text(c, "+$", x + 125, y + 170, MAG)
-    c.arc(x + 300, y + 330, 26, 0, 2 * math.pi); fill(c, "#f2c14e", lw=4)
+    c.new_path(); c.arc(x + 300, y + 330, 26, 0, 2 * math.pi); fill(c, "#f2c14e", lw=4)
     c.arc(x + 250, y + 340, 20, 0, 2 * math.pi); fill(c, "#f2c14e", lw=4)
 
 
 def m_wallet(c, x, y):
-    rrect(c, x + 80, y + 60, 200, 110, 10); fill(c, "#9fd49a", lw=4)
+    rrect(c, x + 80, y + 60, 200, 110, 10); fill(c, "#cfe08f", lw=4)
     rrect(c, x + 40, y + 110, 290, 200, 24); fill(c, BROWN)
-    rrect(c, x + 240, y + 175, 110, 70, 18); fill(c, "#c97a3e")
+    rrect(c, x + 240, y + 175, 110, 70, 18); fill(c, "#729c0b")
     c.arc(x + 275, y + 210, 12, 0, 2 * math.pi); c.set_source_rgba(*rgb("#f2c14e")); c.fill()
 
 
@@ -167,33 +164,29 @@ MOTIFS = {"Budgeting": m_card, "Frugal living": m_piggy, "Saving for retirement"
 
 
 def cover(meta, out):
+    """No headline: the theme prints the title under the picture and crops it (to 5:2 on the home page).
+    Everything that matters stays inside the middle 1000x400."""
     W, H = 1200, 630
     s = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H); c = cairo.Context(s)
-    c.set_source_rgba(*rgb(LAND)); c.paint()
-    tint = TOPIC_TINT.get(meta["topic"], SEA)
-    c.rectangle(760, 0, 440, H); c.set_source_rgba(*rgb(tint)); c.fill()
-    contours(c, 760, 0, 440, H)
-    MOTIFS.get(meta["topic"], m_wallet)(c, 800, 150)
-    c.rectangle(0, 0, W, 14); c.set_source_rgba(*rgb(INK)); c.fill()
-    font(c, BODY, 24); text(c, meta["topic"].upper(), 64, 84, BROWN)
-    font(c, HEAD, 56)
-    lines = wrap(c, meta["title"], 640)
-    while len(lines) > 4:
-        c.set_font_size(c.get_font_matrix().xx - 4); lines = wrap(c, meta["title"], 640)
-    size = c.get_font_matrix().xx
-    y = 150
-    for ln in lines:
-        text(c, ln, 64, y); y += size * 1.12
+    c.set_source_rgba(*rgb(TINT)); c.paint()
+    contours(c, 0, 0, W, H)
+    motif = MOTIFS.get(meta["topic"], m_wallet)
     cv = meta.get("cover") or {}
-    if cv.get("stat"):
-        y += 20
-        font(c, HEAD, 64); text(c, cv["stat"], 64, y + 40, MAG)
-        w = c.text_extents(cv["stat"])[4]
-        font(c, BODY, 24)
-        for i, ln in enumerate(wrap(c, cv.get("stat_label", ""), 640 - w)[:3]):
-            text(c, ln, 64 + w + 20, y + 10 + i * 30)
-    font(c, BODY, 22); text(c, "Finance in Everyday Life", 64, H - 44)
-    c.set_source_rgba(*rgb(MAG)); c.arc(48, H - 52, 7, 0, 2 * math.pi); c.fill()
+    if not cv.get("stat"):
+        motif(c, 420, 135)
+    else:
+        motif(c, 130, 135)
+        size = 130
+        while True:
+            font(c, HEAD, size)
+            if c.text_extents(cv["stat"])[4] <= 510: break
+            size -= 6
+        font(c, BODY, 34)
+        lines = wrap(c, cv.get("stat_label", ""), 510)[:3]
+        y = 315 - (size * .75 + 22 + len(lines) * 44) / 2 + size * .75
+        font(c, HEAD, size); text(c, cv["stat"], 555, y, BROWN)
+        font(c, BODY, 34)
+        for i, ln in enumerate(lines): text(c, ln, 558, y + 56 + i * 44)
     s.write_to_png(str(out))
 
 
@@ -215,7 +208,7 @@ def chart(meta, out):
         c.set_source_rgba(*rgb(MAG if v == mx else SEA)); c.fill()
         val = f'{ch.get("prefix", "")}{v:,.0f}{ch.get("suffix", "")}'
         font(c, HEAD, 30); text(c, val, 60 + lw + bw * v / mx + 16, y + 46)
-    font(c, BODY, 20); text(c, ch.get("note", ""), 60, H - 34, "#4d5e66")
+    font(c, BODY, 20); text(c, ch.get("note", ""), 60, H - 34, "#535353")
     s.write_to_png(str(out))
 
 
@@ -223,11 +216,12 @@ def main(path):
     p = pathlib.Path(path)
     meta = json.loads(p.read_text())
     imgdir = p.parent.parent / "images"; imgdir.mkdir(exist_ok=True)
-    cover(meta, imgdir / f"{p.stem}-cover.png")
-    meta["image"] = f"images/{p.stem}-cover.png"
+    v = meta.get("image_version", "")  # set e.g. "-v2" when redrawing a published picture: Blogger caches by address
+    cover(meta, imgdir / f"{p.stem}-cover{v}.png")
+    meta["image"] = f"images/{p.stem}-cover{v}.png"
     if meta.get("chart"):
-        chart(meta, imgdir / f"{p.stem}-chart.png")
-        meta["chart_image"] = f"images/{p.stem}-chart.png"
+        chart(meta, imgdir / f"{p.stem}-chart{v}.png")
+        meta["chart_image"] = f"images/{p.stem}-chart{v}.png"
     p.write_text(json.dumps(meta, indent=2) + "\n")
     print("wrote", meta["image"], meta.get("chart_image", ""))
 

@@ -44,3 +44,8 @@ every run must end with this block, ready to copy:
 - the post's Blogspot link
 - the exact `seo.description` text on its own line (140-155 characters)
 - "Paste into Blogger > Posts > this post > Post settings > Search Description > Update"
+
+## 6. Pictures
+Drawn by scripts/make_images.py in the blog theme's green (#729c0b). Covers carry no title: the theme prints it below and
+crops the picture. `cover.stat` (the post's best number) and a short `stat_label` appear beside a topic icon.
+To redraw a picture that is already published, add `"image_version": "-v2"` (then -v3...) to the post's .json.
