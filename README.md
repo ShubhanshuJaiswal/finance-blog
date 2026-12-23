@@ -1,6 +1,6 @@
 # finance-blog
 
-Daily US personal-finance posts for **Finance in Everyday Life** (https://raodtofinance.blogspot.com/).
+Daily US personal-finance posts for **Finance in Everyday Life** (https://financeineverydaylife.blogspot.com/).
 
 Each post is `posts/<slug>.html` (article body) plus `posts/<slug>.json` (title, topic, date, excerpt).
 Pushing new posts runs `.github/workflows/publish.yml`, which sends any post not yet listed in
