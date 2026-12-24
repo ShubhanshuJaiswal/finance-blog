@@ -28,7 +28,7 @@ US readers, American spelling, US resources. One post a day, live at 15:00 Europ
 - One main post per phrase, so posts don't compete with each other.
 
 ## Topic queue (tick with the date when used; refill to 10 or more when under 5 remain)
-- [ ] "I lost my job and still leave the house at 8" (shame, identity)
+- [x] 2026-12-24 "I lost my job and still leave the house at 8" (shame, identity) (phrase: i lost my job, 880)
 - [ ] "I love my kids, but I miss my old life" (phrase: parental burnout, 1,000)
 - [ ] "I haven't spoken to my brother in six years" (phrase: estranged from brother, 170)
 - [ ] "I check my partner's phone every night" (reassurance, trust)
