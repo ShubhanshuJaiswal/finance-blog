@@ -10,6 +10,8 @@ Pace: 3 posts a week (Mon, Wed, Fri). Quality before volume: mass-produced pages
 - Open every source before citing it. State study size/limits when they matter. No medical, diet-restriction, fasting or weight-loss advice.
 - Shape: lede (keyword in first two sentences), h2/h3 sections, "Frequently asked questions" (3 h3/p pairs),
   `<div class="takeaway"><h2>Today's small habit</h2>` ending in a question, then `<p class="sources">`.
+- Link every figure or study to its source where it appears in the text, as well as in the sources line. When a new post fits an older one, add a link back.
+- If you change a live post, set "updated": "YYYY-MM-DD" in its .json.
 - Link to 1-2 older posts in the text (real URLs from published.json).
 - .json fields as in the launch posts. Description 130-155 characters. url_slug = keyword phrase.
 - topic is one of: Habit building, Habit stacking, Morning routine, Evening routine, Daily routine, Breaking bad habits, Healthy habits, Habit tracking.

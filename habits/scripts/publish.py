@@ -15,6 +15,30 @@ pb.STYLES = {k: v.replace("#729c0b", "#25a186").replace("#eef4dc", "#e5f0ee").re
              for k, v in pb.STYLES.items()}  # the Blogger theme's colors
 
 
+ADDRESS = json.loads((HERE / "config.json").read_text())["address"]
+AUTHOR = {"@type": "Person", "name": "Shubhanshu Jaiswal", "url": ADDRESS + "p/about.html",
+          "sameAs": ["https://www.linkedin.com/in/shubhanshu-sharad-jaiswal-1a357017"]}
+build_post = pb.build
+
+
+def build(meta, stem, done=None):
+    """This blog's theme adds no article data of its own, so add BlogPosting next to the FAQ block."""
+    seo = meta.get("seo", {})
+    data = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": meta["title"][:110],
+            "description": seo.get("description") or meta.get("excerpt", ""), "datePublished": meta["date"],
+            "dateModified": meta.get("updated", meta["date"]), "author": AUTHOR,
+            "publisher": {"@type": "Organization", "name": "One Small Habit a Day", "url": ADDRESS}}
+    if meta.get("image"):
+        data["image"] = pb.RAW + meta["image"]
+    if (done or {}).get(stem, {}).get("url"):
+        data["mainEntityOfPage"] = done[stem]["url"]
+    text = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return build_post(meta, stem, done) + '<script type="application/ld+json">' + text + "</script>"
+
+
+pb.build = build
+
+
 def pages(blog):
     state = HERE / "published_pages.json"
     done = json.loads(state.read_text()) if state.exists() else {}

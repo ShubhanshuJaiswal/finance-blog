@@ -5,7 +5,8 @@ US readers, American spelling, US resources. One post a day, live at 15:00 Europ
 - One confession per post (900-1,200 words), with a roundup now and then.
 - Confessions are original composites and every post says so. Never copy, closely paraphrase or link a real person's Reddit post.
 - Never imply a psychologist or psychiatrist wrote or reviewed a post unless a named, licensed one did.
-- Shape: lede, composite note, confession card, "The psychology view", "What may help", help box (988 / 911 and topic hotline), question, sources.
+- Shape: lede, composite note, confession card, the psychology view, what may help, help box (988 / 911 and topic hotline), question, sources.
+- Headings: write the psychology section's heading as the question a reader would search ("Is it normal to feel relief when a parent dies?") and answer it in the first sentence. No bare "The psychology view" or "What may help" headings.
 - Link 2-4 opened sources per post; say where researchers disagree. No diagnosis of the narrator, no medication or diet advice.
 - Leave out suicide, self-harm, abuse and eating disorders unless a licensed professional reviews the post.
 - Photos: Unsplash License only, 1500x1000, credited. Objects and places, never recognizable people.
