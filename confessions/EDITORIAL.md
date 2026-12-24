@@ -20,3 +20,4 @@ US readers, American spelling, US resources. Two posts a week at most; quality b
 6. "I said yes to the wedding and I don't want it" (people-pleasing)
 7. "I'm still in love with my ex, and I'm married" (idealizing the past)
 8. "I pretend to be fine at every family dinner" (hiding emotions)
+- Cover photo credit goes at the end, never above the lede (it shows in the homepage preview).
