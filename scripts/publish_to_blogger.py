@@ -37,13 +37,14 @@ STYLES = {
     "<td>": '<td style="padding:6px 8px;border-bottom:1px solid #d9dccd">',
 }
 
-# Visible author line under the cover. The habits and confessions publishers set this to "".
+# Visible author line under the opening paragraph. The habits and confessions publishers set this to "".
 BYLINE = ('<p class="byline-author" style="font-size:.9em;color:#4d5e66">By <a href="https://financeineverydaylife.blogspot.com/p/about.html" '
           'rel="author">Shubhanshu Jaiswal</a></p>')
 
 
 def with_byline(body):
-    m = re.match(r'\s*<p style="text-align:center"><img [^>]*></p>', body)
+    """Put the author line after the opening paragraph, so homepage previews start with the post itself."""
+    m = re.search(r'<p (?:class="lede"|style="font-size:1\.15em;border-left).*?</p>', body, re.S) or re.match(r'\s*<p style="text-align:center"><img [^>]*></p>', body)
     return body[:m.end()] + "\n" + BYLINE + body[m.end():] if m and BYLINE else BYLINE + body
 
 
