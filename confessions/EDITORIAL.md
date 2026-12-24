@@ -16,16 +16,27 @@ US readers, American spelling, US resources. One post a day, live at 15:00 Europ
 - "publish_at" in the .json: that day at 15:00 Amsterdam time, with offset, e.g. "2027-01-05T15:00:00+01:00" (+02:00 in summer time).
 - If no sound source supports a claim, cut the claim.
 
+## SEO (US monthly Google searches, Dec 2026)
+- One primary phrase per post, used in the title or first h2, the first two sentences, url_slug, description and one image alt. Write for the reader first; never repeat it to fill space.
+- Many confession titles have no search volume of their own. Keep the confession as the hook and aim the post at the searched problem behind it.
+- Title under 65 characters where possible: the confession or the question, then the topic phrase.
+- Add "<h2>Frequently asked questions</h2>" with 3 h3/p pairs only when people really ask them. No made-up questions.
+- Link 1-2 related posts in the text. Later, link back to a strong post when a new one covers part of it.
+- Alt text describes the photo. File names use words, not numbers.
+- Phrases: financial infidelity (4,400), anonymous confessions (4,400), reddit confessions (4,400; never imply posts come from Reddit), parental burnout (1,000), how do i deal with guilt (1,000),
+  how can i stop feeling guilty (720), imposter syndrome at work (320), cold feet before wedding (260), estranged from brother (170), parental exhaustion (170), problems when wife earns more than husband (70).
+- One main post per phrase, so posts don't compete with each other.
+
 ## Topic queue (tick with the date when used; refill to 10 or more when under 5 remain)
 - [ ] "I lost my job and still leave the house at 8" (shame, identity)
-- [ ] "I love my kids, but I miss my old life" (parental burnout)
-- [ ] "I haven't spoken to my brother in six years" (estrangement)
+- [ ] "I love my kids, but I miss my old life" (phrase: parental burnout, 1,000)
+- [ ] "I haven't spoken to my brother in six years" (phrase: estranged from brother, 170)
 - [ ] "I check my partner's phone every night" (reassurance, trust)
 - [ ] "I have 600 followers and no one to call" (loneliness)
-- [ ] "I said yes to the wedding and I don't want it" (people-pleasing)
+- [ ] "I said yes to the wedding and I don't want it" (phrase: cold feet before wedding, 260)
 - [ ] "I'm still in love with my ex, and I'm married" (idealizing the past)
 - [ ] "I pretend to be fine at every family dinner" (hiding emotions)
-- [ ] "I earn more than my husband and we both pretend I don't" (money, status)
+- [ ] "I earn more than my husband and we both pretend I don't" (phrase: problems when wife earns more than husband, 70)
 - [ ] "I read the message, and I never answered. That was a year ago" (avoidance, friendship)
 - [ ] "I was the favorite child and I always knew" (sibling guilt)
 - [ ] "I moved across the country and told everyone I love it" (homesickness, regret)
@@ -35,3 +46,6 @@ US readers, American spelling, US resources. One post a day, live at 15:00 Europ
 - [ ] "I replay one embarrassing moment from tenth grade" (rumination)
 - [ ] "I told my friends I got into the college I didn't" (lying, adult looking back)
 - [ ] "I'm relieved when plans get canceled" (social energy)
+- [ ] "I hid a credit card from my wife for three years" (phrase: financial infidelity, 4,400; not before 2027-01-08, the launch post covers it)
+- [ ] "I still feel guilty about something nobody else remembers" (phrase: how do i deal with guilt, 1,000)
+- [ ] "I got the job and I'm waiting for them to notice" (phrase: imposter syndrome at work, 320; not before 2027-01-08)
