@@ -1,0 +1,49 @@
+{
+  "title": "Capital gains tax rate 2026: how to pay 0% before December 31",
+  "topic": "Investing",
+  "date": "2026-12-24",
+  "excerpt": "Some long-term gains are taxed at 0% in 2026, and the room expires December 31. See the brackets, how to find your limit, and how splitting one sale saves a couple $1,335.",
+  "labels": [
+    "Capital gains tax",
+    "Investing",
+    "Tax brackets",
+    "Tax loss harvesting",
+    "Year-end checklist"
+  ],
+  "seo": {
+    "keyword": "capital gains tax rate 2026",
+    "keywords": [
+      "capital gains tax brackets",
+      "short term capital gains tax",
+      "tax loss harvesting",
+      "wash sale rule",
+      "tax gain harvesting"
+    ],
+    "description": "The capital gains tax rate 2026 brackets include a 0% rate. See the income limits, how to find your room, and what to check before December 31.",
+    "url_slug": "capital gains tax rate 2026 zero percent"
+  },
+  "cover": {
+    "stat": "0%",
+    "stat_label": "2026 tax rate on some long-term gains"
+  },
+  "chart": {
+    "title": "Federal tax on a $40,000 gain, by how you sell",
+    "labels": [
+      "Later, all at 15%",
+      "Held under a year",
+      "All at once now",
+      "Split Dec/Jan"
+    ],
+    "values": [
+      6000,
+      5500,
+      1335,
+      0
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "note": "Illustration: married couple, $100,000 wages, standard deduction, no state tax."
+  },
+  "image": "images/2026-12-24-capital-gains-tax-rate-2026-cover.png",
+  "chart_image": "images/2026-12-24-capital-gains-tax-rate-2026-chart.png"
+}
