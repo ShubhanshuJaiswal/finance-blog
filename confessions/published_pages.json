@@ -2,7 +2,7 @@
   "about": {
     "id": "1215964255405391364",
     "url": "https://confessionsanswered.blogspot.com/p/about.html",
-    "hash": "c4f6da7033bcb4057af760d82e23045e2ccddc4a2b905c36bab86020d833ff97"
+    "hash": "c1279d1460ca38c8e0cab60e9a1f8a9ebfbb9f14459032b6518a783393a3f5f3"
   },
   "disclaimer": {
     "id": "5265173156150185457",
@@ -13,5 +13,10 @@
     "id": "1417992696025897754",
     "url": "https://confessionsanswered.blogspot.com/p/privacy-policy.html",
     "hash": "d2ae0328943f41d419c81d65ef0a73efaca71d47f9c874b0a95c765b1c8a1fb6"
+  },
+  "terms-of-service": {
+    "id": "2941324059488267326",
+    "url": "https://confessionsanswered.blogspot.com/p/terms-of-service.html",
+    "hash": "ceec224f732d4aacff68fa8e59ee146e12d6f00405176639b9f6c6a0ba3602c2"
   }
 }
