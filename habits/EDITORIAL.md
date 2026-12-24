@@ -18,6 +18,7 @@ Pace: 3 posts a week (Mon, Wed, Fri). Quality before volume: mass-produced pages
 - Check keywords in ONE Uplika research_google_keywords call (US). The blog is new: prefer specific phrases of ~100-2,000 searches over giant ones.
 
 ## First month (US monthly searches, Google, Dec 2026)
+0. new year resolution ideas (40,500 in December and January): do this one FIRST, before January 1. Angle: small resolutions that survive January
 1. free habit tracker (880; 2,400 in January) with a printable grid
 2. how to break a bad habit (3,600)
 3. evening routine (1,000)
@@ -28,6 +29,15 @@ Pace: 3 posts a week (Mon, Wed, Fri). Quality before volume: mass-produced pages
 8. good study habits (880)
 9. healthy lifestyle habits (880)
 10. how to get rid of bad habits (480; angle: phone scrolling)
+
+After those, topics competitors cover. From competitor sitemaps, checked with US search volumes on 2026-12-24. Cover the topic in our own words: never copy a competitor's text, titles or structure.
+Sites read: James Clear, Zen Habits, Develop Good Habits, Lifehack, Habitify, Reclaim.
+11. how to stop procrastinating (9,900)
+12. how to get motivated (4,400)
+13. how to stop being lazy (2,900; kind angle, never shaming)
+14. how to be disciplined (1,600)
+15. habit loop (1,300)
+16. keystone habits (480)
 
 ## Monthly review
 Read the Search Console figures the owner shares. Improve posts ranking 5-20 before writing new ones on the same subject.

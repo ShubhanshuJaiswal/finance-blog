@@ -53,3 +53,18 @@ To redraw a picture that is already published, add `"image_version": "-v2"` (the
 ## 7. US only (owner, 2026-12-23)
 Every post, title, example, figure, source and keyword is for US readers: dollars, US law, IRS/Fed/SEC/FDIC sources, US products,
 American spelling. No India-specific topics. Link only to US-focused posts.
+
+## 8. Topics competitors cover (US searches/month)
+From competitor sitemaps, checked with US search volumes on 2026-12-24. Cover the topic in our own words: never copy a competitor's text, titles or structure.
+Sites read: NerdWallet, Ramsey Solutions, The Penny Hoarder, Get Rich Slowly, Money Under 30 and others. When the day's news angle has under
+1,000 searches, write one of these instead and tick it with the date:
+- [ ] debt snowball method (18,100), with a worked payoff table
+- [ ] dollar cost averaging (18,100)
+- [ ] how to build credit (14,800)
+- [ ] overdraft fee: how to get one refunded (14,800)
+- [ ] how to improve your credit score (8,100)
+- [ ] pay yourself first (2,900)
+- [ ] how much emergency fund should I have (2,900)
+- [ ] debt avalanche vs snowball (1,600): only if clearly different from the snowball post
+- [ ] index funds for beginners (1,000)
+Already covered: 50 30 20 rule (40,500, the $5,000 budget post), how much life insurance do i need (6,600, term life post).
