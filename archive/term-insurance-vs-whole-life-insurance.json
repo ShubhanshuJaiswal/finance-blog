@@ -1,10 +1,17 @@
 {
   "id": "2736043703408031206",
   "url": "https://financeineverydaylife.blogspot.com/2020/08/term-insurance-vs-whole-life-insurance.html",
-  "title": "Term Insurance vs Whole Life Insurance: Key Differences",
+  "title": "Term vs whole life insurance: which one do you need?",
   "labels": [
-    "Term Insurance",
-    "Whole Life Insurance",
-    "Insurance"
-  ]
+    "Personal finance",
+    "Life insurance",
+    "Term life insurance",
+    "Whole life insurance"
+  ],
+  "topic": "Personal finance",
+  "cover": {
+    "stat": "$750K",
+    "stat_label": "coverage needed in our family example"
+  },
+  "image": "images/term-insurance-vs-whole-life-insurance-cover.png"
 }

@@ -1,10 +1,16 @@
 {
   "id": "2637537028664284819",
   "url": "https://financeineverydaylife.blogspot.com/2023/01/choose-best-checking-account.html",
-  "title": "How to Choose the Best Checking Account",
+  "title": "How to choose a checking account without paying for it",
   "labels": [
-    "bank",
-    "checkingaccount",
-    "Saving"
-  ]
+    "Budgeting",
+    "Checking account",
+    "Banking"
+  ],
+  "topic": "Budgeting",
+  "cover": {
+    "stat": "$249",
+    "stat_label": "a year lost to one monthly fee and three overdrafts"
+  },
+  "image": "images/choose-best-checking-account-cover.png"
 }

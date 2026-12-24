@@ -1,11 +1,16 @@
 {
   "id": "7361813050797517499",
   "url": "https://financeineverydaylife.blogspot.com/2021/05/what-is-cryptocurrency-and-bitcoin-and.html",
-  "title": "What Is Cryptocurrency and Bitcoin, and How Does It Work?",
+  "title": "What is cryptocurrency? Bitcoin, wallets and risks in plain English",
   "labels": [
     "Cryptocurrency",
     "Bitcoin",
-    "Digital Currency",
-    "blockchain"
-  ]
+    "Investing"
+  ],
+  "topic": "Cryptocurrency",
+  "cover": {
+    "stat": "67%",
+    "stat_label": "gain needed to recover from a 40% drop"
+  },
+  "image": "images/what-is-cryptocurrency-and-bitcoin-and-cover.png"
 }

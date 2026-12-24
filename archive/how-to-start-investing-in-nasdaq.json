@@ -1,12 +1,16 @@
 {
   "id": "7233318342592316186",
   "url": "https://financeineverydaylife.blogspot.com/2023/01/how-to-start-investing-in-nasdaq.html",
-  "title": "How to Start Investing in the Nasdaq: A Beginner's Guide",
+  "title": "How to invest in the Nasdaq: a beginner's guide",
   "labels": [
     "Investing",
-    "NASdaq",
-    "Stock",
-    "stockmarket",
-    "trading"
-  ]
+    "Nasdaq",
+    "Index funds"
+  ],
+  "topic": "Investing",
+  "cover": {
+    "stat": "$34,617",
+    "stat_label": "$200 a month for 10 years at a steady 7%"
+  },
+  "image": "images/how-to-start-investing-in-nasdaq-cover.png"
 }

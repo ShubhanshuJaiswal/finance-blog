@@ -2,28 +2,30 @@
 
 One per run (two runs a week), top to bottom. Tick a post ([x] + date) once it is live. Web addresses never change.
 
-- [ ] how-to-choose-credit-card-for-your-needs
-- [ ] choose-best-checking-account
-- [ ] basics-of-federal-income-tax (use the 2027 brackets and standard deduction)
-- [ ] what-is-cryptocurrency-and-bitcoin-and
-- [ ] how-to-build-side-income
-- [ ] teach-finance-to-kids
-- [ ] term-insurance-vs-whole-life-insurance
-- [ ] how-to-start-investing-in-nasdaq
-- [ ] financial-planning-for-21-year-old
-- [ ] basic-taxation-in-america
-- [ ] why-bitcoin-is-above-21k-again (evergreen: what moves the Bitcoin price)
-- [ ] how-does-one-protect-ones-wealth
-- [ ] how-much-will-1-bitcoin-be-worth-in (evergreen: how to read Bitcoin price predictions; no forecasts of our own)
-- [ ] why-did-bitcoin-value-drop-drastically (evergreen: why crypto crashes happen and how to limit the damage)
-- [ ] what-cryptocurrencies-should-you-buy (evergreen: questions to ask before buying any crypto; name no picks)
-- [ ] why-is-dogecoin-becoming-more-popular (evergreen: what meme coins are and their risks)
-- [ ] understand-these-three-points-to-save (evergreen: money habits that hold up in any economy)
-- [ ] how-to-fight-recession (evergreen: how to prepare your own money for a recession)
-- [ ] the-next-big-thing-in-stock (evergreen: how to judge a hot stock trend; no picks)
-- [ ] road-to-follow-your-passion (evergreen: how to afford a career change)
-- [ ] finance-expectations-vs-reality
-- [ ] will-investment-ever-rule-world (evergreen: why investing matters for ordinary households)
+All 22 posts were handled on 2026-12-24 after the blog audit.
+
+- [x] how-to-choose-credit-card-for-your-needs (rewritten 2026-12-24)
+- [x] choose-best-checking-account (rewritten 2026-12-24)
+- [x] basics-of-federal-income-tax (rewritten 2026-12-24)
+- [x] what-is-cryptocurrency-and-bitcoin-and (rewritten 2026-12-24)
+- [x] how-to-build-side-income (rewritten 2026-12-24)
+- [x] teach-finance-to-kids (rewritten 2026-12-24)
+- [x] term-insurance-vs-whole-life-insurance (rewritten 2026-12-24)
+- [x] how-to-start-investing-in-nasdaq (rewritten 2026-12-24)
+- [x] financial-planning-for-21-year-old (rewritten 2026-12-24)
+- [x] how-does-one-protect-ones-wealth (rewritten 2026-12-24)
+- [x] how-to-fight-recession (rewritten 2026-12-24)
+- [x] why-bitcoin-is-above-21k-again (moved to drafts 2026-12-24)
+- [x] how-much-will-1-bitcoin-be-worth-in (moved to drafts 2026-12-24)
+- [x] what-cryptocurrencies-should-you-buy (moved to drafts 2026-12-24)
+- [x] why-did-bitcoin-value-drop-drastically (moved to drafts 2026-12-24)
+- [x] why-is-dogecoin-becoming-more-popular (moved to drafts 2026-12-24)
+- [x] the-next-big-thing-in-stock (moved to drafts 2026-12-24)
+- [x] will-investment-ever-rule-world (moved to drafts 2026-12-24)
+- [x] finance-expectations-vs-reality (moved to drafts 2026-12-24)
+- [x] road-to-follow-your-passion (moved to drafts 2026-12-24)
+- [x] understand-these-three-points-to-save (moved to drafts 2026-12-24)
+- [x] basic-taxation-in-america (moved to drafts 2026-12-24; merged into basics-of-federal-income-tax)
 
 ## How to refresh one post
 1. Originals are backed up in `archive/originals/`. Rewrite `archive/<slug>.html` in full: 500-900 words, same structure as

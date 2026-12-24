@@ -1,10 +1,16 @@
 {
   "id": "7576636964936850725",
   "url": "https://financeineverydaylife.blogspot.com/2023/01/how-to-choose-credit-card-for-your-needs.html",
-  "title": "How to Choose a Credit Card for Your Needs",
+  "title": "How to choose a credit card: a simple test before you apply",
   "labels": [
+    "Budgeting",
     "Credit cards",
-    "finance",
     "Credit score"
-  ]
+  ],
+  "topic": "Budgeting",
+  "cover": {
+    "stat": "22.4%",
+    "stat_label": "average rate on US cards that were charged interest"
+  },
+  "image": "images/how-to-choose-credit-card-for-your-needs-cover.png"
 }

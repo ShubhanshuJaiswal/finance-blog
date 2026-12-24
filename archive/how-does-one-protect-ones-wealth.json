@@ -1,10 +1,16 @@
 {
   "id": "2332566058212659910",
   "url": "https://financeineverydaylife.blogspot.com/2022/03/how-does-one-protect-ones-wealth.html",
-  "title": "How to Protect Your Wealth: 4 Key Principles",
+  "title": "How to protect your money: 5 layers that matter most",
   "labels": [
-    "wealth",
-    "Financial Planning",
-    "Investment"
-  ]
+    "Personal finance",
+    "Insurance",
+    "Saving"
+  ],
+  "topic": "Personal finance",
+  "cover": {
+    "stat": "$250,000",
+    "stat_label": "FDIC cover per depositor, per bank, per ownership category"
+  },
+  "image": "images/how-does-one-protect-ones-wealth-cover.png"
 }

@@ -1,11 +1,17 @@
 {
   "id": "1201315961175047242",
   "url": "https://financeineverydaylife.blogspot.com/2023/01/financial-planning-for-21-year-old.html",
-  "title": "Financial Planning for a 21-Year-Old: 10 Key Steps",
+  "title": "Financial planning in your 20s: a simple plan to start at 21",
   "labels": [
-    "Financial Planning",
-    "finance",
-    "Saving",
-    "Investment"
-  ]
+    "Financial independence",
+    "Financial planning",
+    "Young adults",
+    "Saving"
+  ],
+  "topic": "Financial independence",
+  "cover": {
+    "stat": "$705,070",
+    "stat_label": "$200 a month from age 21 to 65 at a steady 7%"
+  },
+  "image": "images/financial-planning-for-21-year-old-cover.png"
 }

@@ -1,10 +1,17 @@
 {
   "id": "2381996417606464566",
   "url": "https://financeineverydaylife.blogspot.com/2023/01/basics-of-federal-income-tax.html",
-  "title": "Basics of Federal Income Tax: Brackets, Deductions and Credits",
+  "title": "2027 tax brackets explained: how federal income tax works",
   "labels": [
+    "Personal finance",
     "Taxes",
     "Federal income tax",
-    "finance"
-  ]
+    "Tax brackets"
+  ],
+  "topic": "Personal finance",
+  "cover": {
+    "stat": "9%",
+    "stat_label": "real tax rate on a $70,000 salary in 2027"
+  },
+  "image": "images/basics-of-federal-income-tax-cover.png"
 }

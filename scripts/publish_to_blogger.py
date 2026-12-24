@@ -37,6 +37,15 @@ STYLES = {
     "<td>": '<td style="padding:6px 8px;border-bottom:1px solid #d9dccd">',
 }
 
+# Visible author line under the cover. The habits and confessions publishers set this to "".
+BYLINE = ('<p class="byline-author" style="font-size:.9em;color:#4d5e66">By <a href="https://financeineverydaylife.blogspot.com/p/about.html" '
+          'rel="author">Shubhanshu Jaiswal</a></p>')
+
+
+def with_byline(body):
+    m = re.match(r'\s*<p style="text-align:center"><img [^>]*></p>', body)
+    return body[:m.end()] + "\n" + BYLINE + body[m.end():] if m and BYLINE else BYLINE + body
+
 
 def env(name):
     value = os.environ.get(name, "").strip()
@@ -127,7 +136,7 @@ def build(meta, stem, done=None):
     if links:
         cut = body.find('<p style="font-size:.9em;color:#4d5e66">Sources:')
         body = body[:cut] + links + body[cut:] if cut > 0 else body + links
-    return body + "\n" + schema(body)
+    return with_byline(body) + "\n" + schema(body)
 
 
 def labels(meta):
@@ -148,7 +157,7 @@ def archive_work(done):
         meta = json.loads(f.read_text())
         body = (ARCHIVE / f"{f.stem}.html").read_text()
         faq = schema(body)
-        body = body + faq if faq else body
+        body = with_byline(body) + faq if faq else with_byline(body)
         key = f"archive/{f.stem}"
         digest = hashlib.sha256((meta["title"] + body + ",".join(meta["labels"])).encode()).hexdigest()
         if done.get(key, {}).get("hash") != digest:

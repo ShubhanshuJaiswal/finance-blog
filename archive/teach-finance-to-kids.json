@@ -1,10 +1,17 @@
 {
   "id": "2412187042043060916",
   "url": "https://financeineverydaylife.blogspot.com/2023/01/teach-finance-to-kids.html",
-  "title": "How to Teach Kids About Money: 10 Simple Tips",
+  "title": "How to teach kids about money at every age",
   "labels": [
+    "Personal finance",
     "Kids and money",
-    "Saving",
-    "finance"
-  ]
+    "Family finance",
+    "Saving"
+  ],
+  "topic": "Personal finance",
+  "cover": {
+    "stat": "$1,000",
+    "stat_label": "of teen earnings could grow to $21,002 by retirement"
+  },
+  "image": "images/teach-finance-to-kids-cover.png"
 }
