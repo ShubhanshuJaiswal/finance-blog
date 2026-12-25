@@ -1,0 +1,52 @@
+{
+  "title": "20 small New Year resolution ideas that can survive January",
+  "cover_title": "20 small resolutions that can survive January",
+  "topic": "Habit building",
+  "date": "2026-12-25",
+  "excerpt": "Twenty small resolutions with a time or place attached, and a Monday plan for the week you forget.",
+  "labels": [
+    "New Year",
+    "Daily habits",
+    "Good habits"
+  ],
+  "seo": {
+    "keyword": "new year resolution ideas",
+    "keywords": [
+      "new year's resolution examples",
+      "new years goals ideas",
+      "realistic new year's resolutions",
+      "easy new year's resolutions"
+    ],
+    "description": "20 small New Year resolution ideas for health, money, home and fun, plus how to pick one and a simple Monday plan for getting back on track.",
+    "url_slug": "new year resolution ideas"
+  },
+  "chart": {
+    "title": "When do students go to the gym more?",
+    "labels": [
+      "New semester",
+      "New week",
+      "New month",
+      "New year"
+    ],
+    "values": [
+      47.1,
+      33.4,
+      14.4,
+      11.6
+    ],
+    "prefix": "+",
+    "suffix": "%",
+    "note": "Rise in the chance of a gym visit. 11,912 undergraduates at one US university, 2010-2011."
+  },
+  "scene": {
+    "wall": "calendar",
+    "table": [
+      "shoes",
+      "notebook",
+      "seedling",
+      "alarm"
+    ]
+  },
+  "image": "images/2026-12-25-new-year-resolution-ideas-scene.png",
+  "chart_image": "images/2026-12-25-new-year-resolution-ideas-bars.png"
+}
