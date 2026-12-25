@@ -30,7 +30,7 @@ US readers, American spelling, US resources. One post a day, live at 15:00 Europ
 
 ## Topic queue (tick with the date when used; refill to 10 or more when under 5 remain)
 - [x] 2026-12-24 "I lost my job and still leave the house at 8" (shame, identity) (phrase: i lost my job, 880)
-- [ ] "I love my kids, but I miss my old life" (phrase: parental burnout, 1,000)
+- [x] 2026-12-25 "I love my kids, but I miss my old life" (phrase: parental burnout, 1,000)
 - [ ] "I haven't spoken to my brother in six years" (phrase: estranged from brother, 170)
 - [ ] "I check my partner's phone every night" (reassurance, trust) (phrase: relationship anxiety, 4,400)
 - [ ] "I have 600 followers and no one to call" (loneliness) (phrase: i have no friends, 5,400; also how to make friends as an adult, 12,100)
