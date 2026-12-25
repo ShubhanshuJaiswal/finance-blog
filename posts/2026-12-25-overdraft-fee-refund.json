@@ -1,0 +1,47 @@
+{
+  "title": "Overdraft fee refund: how to get your money back in 2026",
+  "topic": "Personal finance",
+  "date": "2026-12-25",
+  "excerpt": "Banks just collected the most overdraft fees in four years. See what each big bank charges, what to say to get a fee refunded, and how one short day can cost $105 or $0.",
+  "labels": [
+    "Overdraft fees",
+    "Bank fees",
+    "Checking accounts",
+    "Saving money"
+  ],
+  "seo": {
+    "keyword": "overdraft fee",
+    "keywords": [
+      "how to get overdraft fees refunded",
+      "overdraft protection",
+      "avoid overdraft fees",
+      "banks with no overdraft fees"
+    ],
+    "description": "Charged an overdraft fee? See what big banks charge in 2026, what to say to get it refunded, and the settings and deadlines that help you avoid it.",
+    "url_slug": "overdraft fee refund how to"
+  },
+  "cover": {
+    "stat": "$105",
+    "stat_label": "in overdraft fees from one short day"
+  },
+  "chart": {
+    "title": "Overdraft fees from one short day, four ways",
+    "labels": [
+      "Do nothing",
+      "Debit coverage off",
+      "Off + one refund",
+      "Cover it in time"
+    ],
+    "values": [
+      105,
+      70,
+      35,
+      0
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "note": "Illustration: $35 fee, three-fee daily cap, one-business-day grace period."
+  },
+  "image": "images/2026-12-25-overdraft-fee-refund-cover.png",
+  "chart_image": "images/2026-12-25-overdraft-fee-refund-chart.png"
+}
