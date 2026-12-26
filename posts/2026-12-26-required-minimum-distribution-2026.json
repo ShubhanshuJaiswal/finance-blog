@@ -1,0 +1,46 @@
+{
+  "title": "Required minimum distribution 2026: beat the December 31 deadline",
+  "topic": "Saving for retirement",
+  "date": "2026-12-26",
+  "excerpt": "Most 2026 RMDs are due Thursday, and missing one can cost 25% of the shortfall. See how to calculate yours, get it out in time, and cut the penalty if you're late.",
+  "labels": [
+    "RMD",
+    "IRA",
+    "Retirement taxes",
+    "Retirement planning"
+  ],
+  "seo": {
+    "keyword": "required minimum distribution",
+    "keywords": [
+      "rmd",
+      "RMD age",
+      "RMD deadline",
+      "RMD penalty",
+      "how to calculate RMD"
+    ],
+    "description": "Your 2026 required minimum distribution is likely due December 31. See how to calculate it, meet your firm's cutoff, and reduce the penalty if you miss it.",
+    "url_slug": "required minimum distribution 2026 deadline"
+  },
+  "cover": {
+    "stat": "$3,049",
+    "stat_label": "penalty for one missed IRA withdrawal"
+  },
+  "chart": {
+    "title": "Penalty on a missed $12,195 RMD",
+    "labels": [
+      "Taken on time",
+      "Fixed in time",
+      "Never fixed"
+    ],
+    "values": [
+      0,
+      1220,
+      3049
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "note": "Illustration: age 75, $300,000 IRA balance on December 31, 2025, no IRS waiver."
+  },
+  "image": "images/2026-12-26-required-minimum-distribution-2026-cover.png",
+  "chart_image": "images/2026-12-26-required-minimum-distribution-2026-chart.png"
+}
