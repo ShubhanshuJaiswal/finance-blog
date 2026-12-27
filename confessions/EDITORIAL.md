@@ -32,7 +32,7 @@ US readers, American spelling, US resources. One post a day, live at 15:00 Europ
 - [x] 2026-12-24 "I lost my job and still leave the house at 8" (shame, identity) (phrase: i lost my job, 880)
 - [x] 2026-12-25 "I love my kids, but I miss my old life" (phrase: parental burnout, 1,000)
 - [x] 2026-12-26 "I haven't spoken to my brother in six years" (phrase: sibling estrangement, 1,300)
-- [ ] "I check my partner's phone every night" (reassurance, trust) (phrase: relationship anxiety, 4,400)
+- [x] 2026-12-27 "I check my partner's phone every night" (reassurance, trust) (phrase: relationship anxiety, 4,400)
 - [ ] "I have 600 followers and no one to call" (loneliness) (phrase: i have no friends, 5,400; also how to make friends as an adult, 12,100)
 - [ ] "I said yes to the wedding and I don't want it" (phrase: cold feet before wedding, 260)
 - [ ] "I'm still in love with my ex, and I'm married" (idealizing the past)
