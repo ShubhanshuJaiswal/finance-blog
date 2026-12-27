@@ -1,0 +1,47 @@
+{
+  "title": "Emergency fund: how much money should you have in 2027?",
+  "topic": "Budgeting",
+  "date": "2026-12-27",
+  "excerpt": "Three to six months of what, exactly? See how counting only essential bills cuts one household's first big goal from $14,400 to $10,200, and where to keep the money now that rates are up.",
+  "labels": [
+    "Emergency fund",
+    "Saving money",
+    "High-yield savings",
+    "Budgeting tips"
+  ],
+  "seo": {
+    "keyword": "emergency fund",
+    "keywords": [
+      "how much emergency fund should i have",
+      "high yield savings account for emergency fund",
+      "how much should i save each month",
+      "how to build an emergency fund"
+    ],
+    "description": "How much emergency fund should you have in 2027? Find your number from essential bills, choose three or six months, and see where to keep the cash.",
+    "url_slug": "emergency fund how much 2027"
+  },
+  "cover": {
+    "stat": "$10,200",
+    "stat_label": "covers three months of essential bills"
+  },
+  "chart": {
+    "title": "Emergency fund target by months covered",
+    "labels": [
+      "1 month",
+      "3 months",
+      "6 months",
+      "9 months"
+    ],
+    "values": [
+      3400,
+      10200,
+      20400,
+      30600
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "note": "Illustration: household with $3,400 a month in essential bills."
+  },
+  "image": "images/2026-12-27-emergency-fund-how-much-cover.png",
+  "chart_image": "images/2026-12-27-emergency-fund-how-much-chart.png"
+}
