@@ -1,0 +1,43 @@
+{
+  "title": "Self-employment tax 2026: what your side hustle owes by January 15",
+  "topic": "Side hustles",
+  "date": "2026-12-28",
+  "excerpt": "About $434 of profit is enough to trigger it, even if no 1099 arrives. See the 2026 rate, what to set aside, who can skip the January 15 payment, and how a mileage log saves $1,027.",
+  "labels": [
+    "Self-employment tax",
+    "Side hustle taxes",
+    "Estimated taxes",
+    "1099 income"
+  ],
+  "seo": {
+    "keyword": "self employment tax",
+    "keywords": [
+      "self employment tax rate",
+      "1099-nec threshold 2026",
+      "how much to set aside for taxes 1099",
+      "quarterly estimated taxes"
+    ],
+    "description": "Self-employment tax on a side hustle starts at about $434 of profit. See the 2026 rate, how much to set aside, and if you must pay by January 15.",
+    "url_slug": "self employment tax side hustle 2026"
+  },
+  "cover": {
+    "stat": "$1,027",
+    "stat_label": "less federal tax with a mileage log"
+  },
+  "chart": {
+    "title": "Federal tax added by a $12,000 side hustle",
+    "labels": [
+      "No mileage log",
+      "With mileage log"
+    ],
+    "values": [
+      2766,
+      1739
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "note": "Illustration: single filer, $55,000 wages, 6,000 business miles in 2026."
+  },
+  "image": "images/2026-12-28-self-employment-tax-side-hustle-cover.png",
+  "chart_image": "images/2026-12-28-self-employment-tax-side-hustle-chart.png"
+}
