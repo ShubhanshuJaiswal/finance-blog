@@ -1,0 +1,47 @@
+{
+  "title": "Debt snowball method: how to pay off debt faster in 2027",
+  "topic": "Personal finance",
+  "date": "2026-12-29",
+  "excerpt": "Paying the smallest debt first looks like bad math. See how it gets one household out of $12,600 of debt 27 months sooner with no extra money, and when the avalanche method is the better pick.",
+  "labels": [
+    "Debt snowball",
+    "Debt payoff",
+    "Credit cards",
+    "New Year money goals"
+  ],
+  "seo": {
+    "keyword": "debt snowball method",
+    "keywords": [
+      "debt snowball",
+      "debt avalanche method",
+      "snowball method of paying off debt",
+      "debt snowball vs avalanche"
+    ],
+    "description": "See how the debt snowball method works, with a $12,600 payoff example, how it compares with the debt avalanche, and five steps to start in January.",
+    "url_slug": "debt snowball method 2027"
+  },
+  "cover": {
+    "stat": "27 months",
+    "stat_label": "sooner out of debt, no extra money"
+  },
+  "chart": {
+    "title": "Total interest on $12,600 of debt, by payoff plan",
+    "labels": [
+      "No rollover",
+      "Snowball",
+      "Snowball +$100",
+      "Avalanche +$100"
+    ],
+    "values": [
+      5974,
+      4212,
+      3101,
+      2917
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "note": "Illustration: four debts at 0% to 31%, $465 a month, fixed payments, no new charges."
+  },
+  "image": "images/2026-12-29-debt-snowball-method-cover.png",
+  "chart_image": "images/2026-12-29-debt-snowball-method-chart.png"
+}
