@@ -34,7 +34,7 @@ US readers, American spelling, US resources. One post a day, live at 15:00 Europ
 - [x] 2026-12-26 "I haven't spoken to my brother in six years" (phrase: sibling estrangement, 1,300)
 - [x] 2026-12-27 "I check my partner's phone every night" (reassurance, trust) (phrase: relationship anxiety, 4,400)
 - [x] 2026-12-28 "I have 600 followers and no one to call" (loneliness) (phrase: i have no friends, 5,400; also how to make friends as an adult, 12,100)
-- [ ] "I said yes to the wedding and I don't want it" (phrase: cold feet before wedding, 260)
+- [x] 2026-12-29 "I said yes to the wedding and I don't want it" (phrase: cold feet before wedding, 260)
 - [ ] "I'm still in love with my ex, and I'm married" (idealizing the past)
 - [ ] "I pretend to be fine at every family dinner" (hiding emotions)
 - [ ] "I earn more than my husband and we both pretend I don't" (phrase: problems when wife earns more than husband, 70)
