@@ -1,0 +1,47 @@
+{
+  "title": "CD ladder: how to lock in rates near 5% and keep cash handy",
+  "topic": "Investing",
+  "date": "2026-12-30",
+  "excerpt": "Splitting $10,000 across five CDs earns about $14 less in year one than a single 5-year CD. See why that can be a bargain, how to build the ladder, and when a savings account is the better pick.",
+  "labels": [
+    "CD ladder",
+    "Certificates of deposit",
+    "Savings rates",
+    "Safe investments"
+  ],
+  "seo": {
+    "keyword": "cd ladder",
+    "keywords": [
+      "how do cds work",
+      "cd vs high yield savings account",
+      "cd laddering strategy",
+      "cd early withdrawal penalty"
+    ],
+    "description": "See how a CD ladder works with a $10,000 example at December 2026 rates, how it compares with a high-yield savings account, and five steps to build one.",
+    "url_slug": "cd ladder how it works 2027"
+  },
+  "cover": {
+    "stat": "$486",
+    "stat_label": "first-year interest on a $10,000 CD ladder"
+  },
+  "chart": {
+    "title": "First-year interest on $10,000, by where you keep it",
+    "labels": [
+      "Avg. savings",
+      "Avg. 1-yr CD",
+      "CD ladder",
+      "5-year CD"
+    ],
+    "values": [
+      43,
+      184,
+      486,
+      500
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "note": "Illustration: 0.43%, 1.84%, five rungs at 4.60% to 5.00%, and 5.00% APY, before taxes."
+  },
+  "image": "images/2026-12-30-cd-ladder-cover.png",
+  "chart_image": "images/2026-12-30-cd-ladder-chart.png"
+}
