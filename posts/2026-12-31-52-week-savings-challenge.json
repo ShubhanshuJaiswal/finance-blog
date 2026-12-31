@@ -1,0 +1,45 @@
+{
+  "title": "52 week savings challenge 2027: the order that saves you sooner",
+  "topic": "Frugal living",
+  "date": "2026-12-31",
+  "excerpt": "Every version of the challenge saves $1,378, but one reaches $400 in February and another takes until July. Compare the classic, flat, and reverse plans, and pick the one your January can handle.",
+  "labels": [
+    "Savings challenge",
+    "Saving money",
+    "No spend challenge",
+    "New Year money goals"
+  ],
+  "seo": {
+    "keyword": "52 week savings challenge",
+    "keywords": [
+      "money saving challenge",
+      "no spend challenge",
+      "100 envelope challenge",
+      "52 week money challenge"
+    ],
+    "description": "Start the 52 week savings challenge in 2027 with a side-by-side chart: classic, flat, or reverse. See which order gets you to $400 months sooner.",
+    "url_slug": "52 week savings challenge 2027"
+  },
+  "cover": {
+    "stat": "$1,378",
+    "stat_label": "saved in 52 weekly deposits"
+  },
+  "chart": {
+    "title": "Saved after 26 weeks, by order of deposits",
+    "labels": [
+      "Classic",
+      "Flat",
+      "Reverse"
+    ],
+    "values": [
+      351,
+      689,
+      1027
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "note": "Illustration: weekly deposits from January 1, 2027, before interest. All three total $1,378."
+  },
+  "image": "images/2026-12-31-52-week-savings-challenge-cover.png",
+  "chart_image": "images/2026-12-31-52-week-savings-challenge-chart.png"
+}
