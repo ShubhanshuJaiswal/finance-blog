@@ -18,7 +18,7 @@ US readers, American spelling, prices in US dollars. Main games (owner, 2026-12-
 - [x] 2026-12-30 Minecraft: commands (18,100)
 - [x] 2026-12-30 Roblox: promo codes (14,800)
 - [ ] GTA 6: is there an online mode, and when? (gta 6 online release date, 823,000 in Nov)
-- [ ] Roblox: Blox Fruits codes (165,000)
+- [x] 2027-01-01 Roblox: Blox Fruits codes (165,000)
 - [ ] Minecraft: Deep Freeze update, 26.4 / Bedrock 26.70 (minecraft new update, 14,800)
 - [ ] GTA 6: PC release date, what is confirmed (gta 6 pc release date, 1,000,000 in Nov)
 - [ ] Minecraft: best seeds for the current version (minecraft seeds, 60,500)
