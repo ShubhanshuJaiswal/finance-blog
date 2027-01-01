@@ -1,0 +1,46 @@
+{
+  "title": "Roth IRA contribution limits 2027: why you may have two to fill",
+  "topic": "Saving for retirement",
+  "date": "2027-01-01",
+  "excerpt": "The limit is still $7,500, but until April 15 you can fill 2026 and 2027. See the new income limits, how labeling deposits gets one saver $3,500 more, and when the new Saver's Match changes the order.",
+  "labels": [
+    "Roth IRA",
+    "IRA",
+    "Contribution limits",
+    "Retirement planning",
+    "Saver's Match"
+  ],
+  "seo": {
+    "keyword": "roth ira contribution limits 2027",
+    "keywords": [
+      "max roth ira contribution",
+      "roth ira income limits 2027",
+      "ira contribution limits 2027",
+      "roth ira contribution limits"
+    ],
+    "description": "Roth IRA contribution limits 2027: $7,500, or $8,600 at 50+. See the new income limits, the April 15 deadline for 2026, and which year to fill first.",
+    "url_slug": "roth ira contribution limits 2027"
+  },
+  "cover": {
+    "stat": "$15,000",
+    "stat_label": "for 2026 and 2027 combined, if under 50"
+  },
+  "chart": {
+    "title": "How much fits in a Roth IRA this year, by tax-year label",
+    "labels": [
+      "All 2027",
+      "2026 first",
+      "Both years maxed"
+    ],
+    "values": [
+      7500,
+      11000,
+      15000
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "note": "Illustration: under 50, full limit both years; first two bars save $5,000 now plus $500 a month."
+  },
+  "image": "images/2027-01-01-roth-ira-contribution-limits-2027-cover.png",
+  "chart_image": "images/2027-01-01-roth-ira-contribution-limits-2027-chart.png"
+}
