@@ -38,7 +38,7 @@ US readers, American spelling, US resources. One post a day, live at 15:00 Europ
 - [ ] "I'm still in love with my ex, and I'm married" (idealizing the past) (not before 2027-01-12, too close to the 12-29 wedding post)
 - [x] 2026-12-30 "I pretend to be fine at every family dinner" (hiding emotions) (phrase: suppressing emotions, 2,900; also bottling up emotions, 720)
 - [x] 2026-12-31 "I earn more than my husband and we both pretend I don't" (phrase: breadwinner wife, 110; also problems when wife earns more than husband, 70)
-- [ ] "I read the message, and I never answered. That was a year ago" (avoidance, friendship)
+- [x] 2027-01-01 "I read the message, and I never answered. That was a year ago" (avoidance, friendship) (phrase: avoidance behavior, 4,400; also reconnecting with old friends, 480)
 - [ ] "I was the favorite child and I always knew" (sibling guilt)
 - [ ] "I moved across the country and told everyone I love it" (homesickness, regret)
 - [ ] "I can't throw away my dad's voicemail" (continuing bonds in grief)
