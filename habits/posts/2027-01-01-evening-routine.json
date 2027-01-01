@@ -1,0 +1,33 @@
+{
+  "title": "A simple evening routine: 60 minutes, or 10 on a bad night",
+  "cover_title": "A simple evening routine",
+  "topic": "Evening routine",
+  "date": "2027-01-01",
+  "excerpt": "A step-by-step evening schedule, a chart for when to start it, and a 10-minute version for late nights.",
+  "labels": [
+    "Evening routine",
+    "Daily routine",
+    "Healthy habits"
+  ],
+  "seo": {
+    "keyword": "evening routine",
+    "keywords": [
+      "bedtime routine for adults",
+      "how to wind down before bed",
+      "night routine list",
+      "evening routine ideas",
+      "evening routine checklist"
+    ],
+    "description": "An easy evening routine in 60 minutes or 10: a step-by-step schedule, a start-time chart based on your alarm, and fixes for nights that go wrong.",
+    "url_slug": "evening routine"
+  },
+  "scene": {
+    "wall": "night",
+    "table": [
+      "lamp",
+      "openbook",
+      "alarm"
+    ]
+  },
+  "image": "images/2027-01-01-evening-routine-scene.png"
+}
