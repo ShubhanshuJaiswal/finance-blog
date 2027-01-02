@@ -1,0 +1,45 @@
+{
+  "title": "1099-DA for 2026: what to do if your crypto cost basis is blank",
+  "topic": "Cryptocurrency",
+  "date": "2027-01-02",
+  "excerpt": "Bitcoin fell about 44% in 2026, but a tax form with a blank cost box can turn a loss into a taxable gain. See who gets a blank, how to fix it on Form 8949, and why it's worth $1,410 in one example.",
+  "labels": [
+    "1099-DA",
+    "Crypto taxes",
+    "Bitcoin",
+    "Tax season 2027"
+  ],
+  "seo": {
+    "keyword": "1099-da",
+    "keywords": [
+      "crypto taxes",
+      "how to report crypto on taxes",
+      "taxes on crypto gains",
+      "crypto cost basis"
+    ],
+    "description": "Got a 1099-DA with no cost basis? See why the box is blank, how to report crypto on taxes with your real cost, and what to do before you file for 2026.",
+    "url_slug": "1099-da missing cost basis 2026"
+  },
+  "cover": {
+    "stat": "$1,410",
+    "stat_label": "tax gap from one blank box"
+  },
+  "chart": {
+    "title": "One bitcoin sale: what the tax form shows and leaves out",
+    "labels": [
+      "Sale proceeds",
+      "What he paid",
+      "Loss to claim"
+    ],
+    "values": [
+      5000,
+      10000,
+      5000
+    ],
+    "prefix": "$",
+    "suffix": "",
+    "note": "Illustration: bitcoin bought in 2025, moved to a new exchange, and sold in late 2026."
+  },
+  "image": "images/2027-01-02-form-1099-da-missing-cost-basis-cover.png",
+  "chart_image": "images/2027-01-02-form-1099-da-missing-cost-basis-chart.png"
+}
